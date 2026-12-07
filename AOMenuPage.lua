@@ -596,6 +596,10 @@ function AOMenuPage:onTabOpen(settingsFrame)
     if self._updateAlternating ~= nil then
         self._updateAlternating(self.aoLayout)
     end
+    if settingsFrame ~= nil and settingsFrame.settingsSlider ~= nil and self.aoLayout ~= nil
+            and settingsFrame.settingsSlider.setDataElement ~= nil then
+        settingsFrame.settingsSlider:setDataElement(self.aoLayout)
+    end
 end
 
 -- Tab-Button -------------------------------------------------------------------

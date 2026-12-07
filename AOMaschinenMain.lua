@@ -117,15 +117,8 @@ function AOMaschinenMain.pruefen()
 
             if tage > 0 then
                 AOMaschinen.buchen(vehicle, "tage", tage)
-                if geleast then
-                    if proTag >= 0 then
-                        AOMaschinen.buchen(vehicle, "leasing", proTag * tage)
-                    end
-                elseif vehicle.getDailyUpkeep ~= nil and AOMaschinen.getStoreItem(vehicle) ~= nil then
-                    local unterhalt = vehicle:getDailyUpkeep()
-                    if type(unterhalt) == "number" and unterhalt > 0 then
-                        AOMaschinen.buchen(vehicle, "unterhalt", unterhalt * tage)
-                    end
+                if geleast and proTag >= 0 then
+                    AOMaschinen.buchen(vehicle, "leasing", proTag * tage)
                 end
             end
 

@@ -147,6 +147,12 @@ end
 
 -- Zins haengt hier mit dran, so gibt es nur einen Monatszaehler.
 function AOGrundsteuer.monatswechsel()
+    -- Fuhrparksteuer im selben Durchlauf, sonst kommt sie bis zu 30 s spaeter
+    -- und die Bremse kann die beiden nicht mehr gemeinsam kuerzen
+    if FuhrparkSteuer ~= nil and FuhrparkSteuer.bereit and FuhrparkSteuer.CFG ~= nil
+            and FuhrparkSteuer.CFG.enabled and FuhrparkSteuer.pruefeZeit ~= nil then
+        FuhrparkSteuer.pruefeZeit()
+    end
     AOGrundsteuer.rechneAb(1)
     if AOZins ~= nil and AOZins.verzinse ~= nil then
         AOZins.verzinse()

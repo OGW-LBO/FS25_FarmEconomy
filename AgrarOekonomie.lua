@@ -25,6 +25,7 @@ AgrarOekonomie.CFG = {
     bremseAktiv        = true,
     bremseAnteil       = 0.25,     -- max. Anteil der Tageseinnahmen pro Spieltag
     bremseFenster      = 5,        -- Tage, ueber die die Einnahmen gemittelt werden
+    bremsePolster      = 2,        -- Liste: 0 nie, 1/2/3 = kein Deckel ab 10/20/50-facher Forderung auf dem Konto
     notbremseKonto     = 50000,    -- darunter wird gar nicht mehr abgebucht
     -- vehicle.age zaehlt Monate, nicht Tage
     karenzMonate       = 3,        -- so viele Spielmonate sind Neufahrzeuge steuerfrei
@@ -76,6 +77,9 @@ AgrarOekonomie.CFG = {
     -- Maschinenkosten (AOMaschinen.lua) --------------------------------
     -- zaehlt nur, veraendert keine Kosten
     mkAktiv            = true,
+    -- Fuhrpark-Datei je Hof (AOFuhrparkExport.lua): 0 aus, 1 beim Speichern,
+    -- 2/3/4 zusaetzlich alle 5/15/60 Minuten
+    fpExport           = 0,
 
     meldungen          = true,
     debug              = false,
@@ -248,6 +252,7 @@ end
 AgrarOekonomie.warteschlange  = {}   -- { farmId, betrag, moneyType, quelle, fertig }
 AgrarOekonomie.schlangeFrisch = false
 AgrarOekonomie.letzteKappung  = {}   -- [farmId] = { tag, gewollt, echt, grund }
+AgrarOekonomie.POLSTER_FACH   = { [0] = 0, 10, 20, 50 }
 
 -- Wie viel von "gewollt" heute noch abgebucht werden darf, und warum weniger.
 function AgrarOekonomie.getSpielraum(farmId, gewollt)
@@ -257,10 +262,14 @@ function AgrarOekonomie.getSpielraum(farmId, gewollt)
     end
 
     local frei, grund = gewollt, nil
+    local geld = AgrarOekonomie.getFarmGeld(farmId)
 
-    -- Deckel: pro Spieltag nur ein Anteil der mittleren Einnahmen
+    -- Deckel: pro Spieltag nur ein Anteil der mittleren Einnahmen,
+    -- es sei denn, das Konto traegt die Forderung locker
+    local fach = AgrarOekonomie.POLSTER_FACH[math.floor(cfg.bremsePolster or 0)] or 0
+    local polster = fach > 0 and geld ~= nil and geld >= gewollt * fach
     local schnitt = AgrarOekonomie.getTagesEinnahmen(farmId)
-    if schnitt > 0 then
+    if not polster and schnitt > 0 then
         local budget = schnitt * math.max(0, cfg.bremseAnteil or 0.25)
         local rest   = math.max(0, budget - (AgrarOekonomie.abgebucht[farmId] or 0))
         if rest < frei then
@@ -269,7 +278,6 @@ function AgrarOekonomie.getSpielraum(farmId, gewollt)
     end
 
     -- Notbremse: nicht unter den Mindestkontostand
-    local geld = AgrarOekonomie.getFarmGeld(farmId)
     if geld ~= nil then
         local spielraum = math.max(0, geld - (cfg.notbremseKonto or 0))
         if spielraum < frei then
@@ -426,6 +434,14 @@ function AgrarOekonomie.installiereHooks()
 
     FSBaseMission.addMoney = Utils.overwrittenFunction(FSBaseMission.addMoney,
         function(mission, superFunc, amount, farmId, moneyType, ...)
+            local aus = nil
+            if AOGeldarten ~= nil and AgrarOekonomie.istServer() then
+                AOGeldarten.merke(moneyType, amount)
+                aus = AOGeldarten.ausnahme(moneyType)
+            end
+            if aus == "alles" then
+                return superFunc(mission, amount, farmId, moneyType, ...)
+            end
             -- nur auf dem Server, sonst kuerzt der Client nochmal und der Faktor wirkt doppelt
             if AgrarOekonomie.istServer()
                     and amount ~= nil and amount > 0
@@ -454,7 +470,7 @@ function AgrarOekonomie.installiereHooks()
                 if AOBericht ~= nil and AOBericht.buche ~= nil then
                     AOBericht.buche(farmId, moneyType, amount)
                 end
-                if AOKassenbuch ~= nil and AOKassenbuch.buche ~= nil then
+                if aus ~= "kassenbuch" and AOKassenbuch ~= nil and AOKassenbuch.buche ~= nil then
                     AOKassenbuch.buche(farmId, moneyType, amount)
                 end
                 if AOMaschinen ~= nil and AOMaschinen.buche ~= nil then
@@ -479,8 +495,9 @@ function AgrarOekonomie.befehlStatus(_)
             tostring(cfg.preiseAktiv), cfg.preisFruechte, cfg.preisProdukte),
         string.format("  Grundsteuer: aktiv=%s  Satz=%.3f/Jahr",
             tostring(cfg.grundsteuerAktiv), cfg.grundsteuerProJahr),
-        string.format("  Bremse: aktiv=%s  Anteil=%.2f  Fenster=%d Tage  Notbremse=%s  Karenz=%d Monate",
+        string.format("  Bremse: aktiv=%s  Anteil=%.2f  Fenster=%d Tage  Polster=%dx  Notbremse=%s  Karenz=%d Monate",
             tostring(cfg.bremseAktiv), cfg.bremseAnteil, math.floor(cfg.bremseFenster),
+            AgrarOekonomie.POLSTER_FACH[math.floor(cfg.bremsePolster or 0)] or 0,
             AgrarOekonomie.formatGeld(cfg.notbremseKonto), math.floor(cfg.karenzMonate)),
         string.format("  Verbrauch: Bindegarn=%.1fx  Netz=%.1fx  Folie=%.1fx",
             cfg.verbrauchBindegarn, cfg.verbrauchNetz, cfg.verbrauchFolie),

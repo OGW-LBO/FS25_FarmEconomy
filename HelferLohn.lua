@@ -154,12 +154,27 @@ function HelferLohn.getHelperMoneyType()
     return mt
 end
 
+-- g_NachbarFelderManager liegt in der Umgebung von LivingRoads (frueher NachbarFelder)
+function HelferLohn.getLivingRoads()
+    if g_NachbarFelderManager ~= nil then
+        return g_NachbarFelderManager
+    end
+    for _, modName in ipairs({ "FS25_LivingRoads", "FS25_NachbarFelder" }) do
+        local env = _G[modName]
+        if type(env) == "table" and env.g_NachbarFelderManager ~= nil then
+            return env.g_NachbarFelderManager
+        end
+    end
+    return nil
+end
+
 -- Jede vorhandene Farm ausser Zuschauern (0) und der NPC-Farm von NachbarFelder
 function HelferLohn.isHumanFarm(farmId)
     if type(farmId) ~= "number" or farmId < 1 then
         return false
     end
-    if g_NachbarFelderManager ~= nil and g_NachbarFelderManager.farmId == farmId then
+    local livingRoads = HelferLohn.getLivingRoads()
+    if livingRoads ~= nil and livingRoads.farmId == farmId then
         return false
     end
     if g_farmManager ~= nil and g_farmManager.getFarmById ~= nil

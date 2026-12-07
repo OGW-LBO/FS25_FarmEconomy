@@ -23,6 +23,7 @@ DATEIEN = [
     "gui/AOMenu.xml",
     # Kern und gemeinsame Infrastruktur
     "AgrarOekonomie.lua",
+    "AOGeldarten.lua",
     "AOSettings.lua",
     "AOSettingsEvent.lua",
     "AOProduktionEvent.lua",
@@ -59,6 +60,9 @@ DATEIEN = [
     "AOKassenbuch.lua",
     "AOMaschinen.lua",
     "AOMaschinenMain.lua",
+    "AOFuhrparkSeite.lua",
+    "AOFuhrparkExport.lua",
+    "AOFuhrparkExportEvent.lua",
     "AOMaschinenEvent.lua",
     "AOAbgaben.lua",
     "AOAbgabenEvent.lua",

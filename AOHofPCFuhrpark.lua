@@ -6,6 +6,7 @@
 -- OGW
 
 AOHofPC.FP_ZEILEN = 10
+AOHofPC.FP_MIN_BALKEN = 1
 AOHofPC.FP_WAHL   = { "jahr", "vorjahr", "gesamt" }
 
 local t = AOHofPC.t
@@ -267,6 +268,13 @@ function AOHofPC:fpDetail(r)
                 r.proStunde ~= nil and AOHofPC.geld(r.proStunde) or "-",
                 r.proHa ~= nil and AOHofPC.geld(r.proHa) or "-") or "-" },
         }
+        if (r.unterhalt or 0) == 0 then
+            for i = #zeilen, 1, -1 do
+                if zeilen[i][1] == "ao_mk_dUnterhalt" then
+                    table.remove(zeilen, i)
+                end
+            end
+        end
     else
         AOHofPC.zeigen(self.fpDBild, false)
         AOHofPC.text(self.fpDName, "")
@@ -349,7 +357,7 @@ function AOHofPC:fuelleFuhrpark()
                 local wert = math.max(0, seg.wert(r) or 0)
                 AOHofPC.farbe(element, seg.farbe)
                 AOHofPC.verschiebe(element, versatz)
-                versatz = versatz + AOHofPC.breite(element, hoechste > 0 and wert / hoechste or 0)
+                versatz = versatz + AOHofPC.breite(element, hoechste >= AOHofPC.FP_MIN_BALKEN and wert / hoechste or 0)
             end
 
             AOHofPC.zeigen(self["fpZustGrund" .. i], true)

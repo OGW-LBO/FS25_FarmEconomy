@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <modDesc descVersion="116" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
     <author>OGW</author>
-    <version>1.2.0.0</version>
+    <version>1.3.0.1</version>
 
     <title>
         <de>Agrar-Ökonomie</de>
@@ -18,20 +18,26 @@ Bei den Kosten zahlst du laufend für jedes eigene Fahrzeug und Gerät. Was im A
 
 Ab Werk aus, aber dabei: Spritverbrauch stufenlos statt Wenig/Normal/Hoch, getrennt für Feld und Straße, auf Wunsch aus der Motorleistung gerechnet und im Tacho angezeigt. Guthabenzinsen auf Kontostand minus Kredit, gestaffelt, damit ein volles Konto nicht von allein wächst. Und eine Produktionsgeschwindigkeit für alle Produktionen oder einzelne Gebäude.
 
-Damit kein Spielstand kaputtgeht, gibt es eine Bremse. Die Mod darf pro Tag nur einen Teil der üblichen Einnahmen abbuchen, und unter einem Mindestkontostand zieht sie gar nichts mehr ab.
+Damit kein Spielstand kaputtgeht, gibt es eine Bremse. Die Mod darf pro Tag nur einen Teil der üblichen Einnahmen abbuchen, und unter einem Mindestkontostand zieht sie gar nichts mehr ab. Wer dagegen ein dickes Polster auf dem Konto hat, zahlt die Steuern voll.
 
-Wohin das Geld fließt, zeigt der Hof-PC: Strg+K schaltet ihn ein, zu Fuß wie im Fahrzeug. Das Kassenbuch darin hat eine Rangliste der größten Posten und die letzten Buchungen, Monat für Monat und Jahr für Jahr. Der Fuhrpark führt für jede Maschine ein eigenes Konto mit Wertverlust, Reparaturen, Diesel und Steuer, dazu Kosten je Betriebsstunde. Unter Abgaben & Helfer stehen Steuern, Zinsen, Helferlöhne und wie viel Luft die Bremse noch lässt. Die Buchungen dieses und des vorigen Spieljahres landen mit Spielmonat, Gruppe und Betrag in einer Datei im Ordner des Spielstands: als Tabelle für die Tabellenkalkulation und als fertige Seite mit Diagrammen, die sich im Browser öffnen lässt. Posten, die im Sekundentakt anfallen, etwa Sprit und laufende Kosten, stehen als Tagessumme darin, sonst wäre die Datei nach einer Stunde nicht mehr lesbar.
+Wohin das Geld fließt, zeigt der Hof-PC: Strg+K schaltet ihn ein, zu Fuß wie im Fahrzeug. Das Kassenbuch darin hat eine Rangliste der größten Posten und die letzten Buchungen, Monat für Monat und Jahr für Jahr. Der Fuhrpark führt für jede Maschine ein eigenes Konto mit Wertverlust, Reparaturen, Diesel und Steuer, dazu Kosten je Betriebsstunde. Unter Abgaben & Helfer stehen Steuern, Zinsen, Helferlöhne und wie viel Luft die Bremse noch lässt. Die Buchungen dieses und des vorigen Spieljahres landen mit Spielmonat, Gruppe und Betrag in einer Datei im Ordner des Spielstands: als Tabelle für die Tabellenkalkulation und als fertige Seite mit Diagrammen, die sich im Browser öffnen lässt. Posten, die im Sekundentakt anfallen, etwa Sprit und laufende Kosten, stehen als Tagessumme darin, sonst wäre die Datei nach einer Stunde nicht mehr lesbar. Und wer den Fuhrpark außerhalb des Spiels braucht, etwa für eine eigene Auswertung, lässt sich je Hof eine Datei schreiben: eine XML für andere Programme und daneben eine Übersicht mit Kacheln, Kostenbalken und Tabelle, die im Browser aufgeht. Im Mehrspieler bekommt jeder Spieler die Datei seines Hofs auf den eigenen PC, der Server hat alle.
 
 Eingestellt wird im ESC-Menü unter Einstellungen, Reiter Agrar-Ökonomie, im Multiplayer nur von Admins. Die Hilfe im Spiel erklärt jeden Teil. Läuft auf jeder Karte, auch mit Früchten, die das Grundspiel nicht kennt. Zusammen mit der Mod Betriebsübersicht (Farm Overview) bekommst du außerdem einen Jahresvergleich deiner Finanzen, und deren Übersicht über Felder, Tiere und Lager steht dann auch im Hof-PC.
 
 Nur PC/Mac.
 
-Changelog 1.2.0.0:
-- Hof-PC: Strg+K öffnet jetzt statt des Kassenbuch-Fensters einen Hof-PC, auch im Fahrzeug. Darauf laufen Start, Kassenbuch, Fuhrpark, Abgaben & Helfer und, wenn Farm Overview geladen ist, die Betriebsübersicht. Lange Listen blättern mit dem Mausrad oder über die Pfeile am Rand.
-- Fuhrpark: Jede Maschine führt ein eigenes Konto mit Wertverlust, Reparaturen, Diesel, Fuhrpark-Steuer und Unterhalt, für das laufende Spieljahr und seit dem Kauf. Die Liste lässt sich nach Kosten sortieren und zeigt die Kosten je Betriebsstunde. Für Maschinen, die schon vor dem Update auf dem Hof standen, rechnet die Mod Betriebsstunden und Wertverlust seit dem Kauf nach. Die Maschinenkonten lassen sich in den Einstellungen abschalten.
-- Diesel, den ein Helfer verfährt, landet beim richtigen Fahrzeug. Guthabenzinsen stehen im Kassenbuch als eigener Posten.
-- Kassenbuch: Kleinstbeträge unter 10 € stehen nicht mehr in der Liste der letzten Buchungen. In der Datei im Spielstand bleiben sie erhalten.
-- Einzelspieler: Kassenbuch und Jahresvergleich werden immer dem eigenen Hof zugeordnet.]]></de>
+Changelog 1.3.0.1:
+- Fuhrpark-Datei: Auf Wunsch schreibt die Mod alle Fahrzeuge und Geräte eines Hofs in eine XML, mit Kategorie, eigen oder geleast, Alter, Stunden, Kaufpreis, Zeitwert, Zustand und Reparaturen, außerdem Marke, Leistung, Gewicht, Tankinhalt, Verschmutzung, Nutzung, Anhängung und Standort. Laufen die Maschinenkonten mit, stehen deren Kosten auch drin. Daneben liegt eine HTML-Seite für den Browser. Geschrieben wird beim Speichern und je nach Einstellung zusätzlich alle 5, 15 oder 60 Minuten. Ab Werk aus, eingeschaltet wird unter Einstellungen, Abschnitt Kassenbuch. Ein neuer Spielstand muss dafür einmal gespeichert sein, im Mehrspieler kommt die Datei, sobald der Server speichert.
+- Im Mehrspieler legt der Server die Dateien aller Höfe in seinem modSettings-Ordner ab, jeder Spieler bekommt die seines Hofs in seinen eigenen.
+- Geldarten anderer Mods lassen sich in modSettings/FS25_FarmEconomy/geldarten.xml ausnehmen, entweder nur aus dem Kassenbuch oder ganz. Welche Geldarten gebucht wurden, schreibt der Server beim Speichern in dieselbe Datei.
+- Einstellungen: Der Scrollbalken rechts im Reiter Agrar-Ökonomie lässt sich wieder ziehen.
+- Maschinenkonten: Der Unterhalt pro Tag aus dem Shop zählt nicht mehr mit. Das Spiel zieht ihn nie ab, im Konto stand also Geld, das nie geflossen ist.
+- Hof-PC: Kleinstbeträge zu Beginn des Spieljahrs füllen die Kostenbalken im Fuhrpark nicht mehr ganz aus.
+- Helferlohn: Die Verkehrsfahrzeuge der Mod Lebendige Straßen sind jetzt ausgenommen. Vorher sagte ihnen manchmal der Helfer ab, und sie blieben stehen.
+- Sicherheitsbremse: Liegt auf dem Konto mindestens das 20-Fache der fälligen Steuer, setzt der Tagesdeckel aus. Einstellbar unter „Deckel aussetzen bei Konto ab“, „nie“ lässt alles wie bisher. Vorher bekam ein gut gefüllter Hof mit wenig Einnahmen die Steuern fast ganz erlassen.
+- Grund- und Fuhrparksteuer werden am Monatswechsel jetzt wirklich gemeinsam gedeckelt. Die Fuhrparksteuer kam bis zu 30 Sekunden später und ging dann oft leer aus.
+
+Update von 1.2: Kein neuer Spielstand nötig, die alte ZIP einfach ersetzen. Kassenbuch, Maschinenkonten und Einstellungen bleiben erhalten, die neue Fuhrpark-Datei ist ab Werk aus. Schon gebuchter Unterhalt bleibt in den Maschinenkonten stehen, es kommt nur keiner mehr dazu. Im Mehrspieler brauchen Server und alle Spieler 1.3.0.1. Neu ist, dass bei gut gefülltem Konto der Tagesdeckel nicht mehr greift. Wer das alte Verhalten will, stellt „Deckel aussetzen bei Konto ab“ auf „nie“. Die Tasten bleiben gleich, Patch 1.25.1 ist weiter Voraussetzung.]]></de>
         <en><![CDATA[In the base game, money stops mattering after a few harvests. Crops sell high, and a tractor you have paid off never costs you anything but diesel again. Farm Economy pushes back on both sides.
 
 You get less for your crops and for goods from your productions. Milk, animals, wood, bales and contracts are left alone. An optional automatic mode looks at what your farm earned per hectare once a year and nudges the price factor until it matches the difficulty you picked.
@@ -40,20 +46,26 @@ On the cost side there is a fleet tax on every vehicle and implement you own, wi
 
 Off by default but ready when you are: fuel use set freely instead of low/normal/high, separate for field work and road, optionally based on engine power and shown in the speedometer. Interest on savings, paid on your balance minus any loan and tiered so a big account does not grow on its own. And a production speed setting for all productions or single buildings.
 
-A safety brake makes sure none of this wrecks a save. What the mod charges per day is capped at a share of your usual income, and below a minimum balance it stops charging at all.
+A safety brake makes sure none of this wrecks a save. What the mod charges per day is capped at a share of your usual income, and below a minimum balance it stops charging at all. With a big cushion in the bank, though, you pay the full tax.
 
-Where the money goes is what the farm PC shows: Ctrl+K switches it on, on foot or in a vehicle. Its cash book has a ranking of the largest items and the latest bookings, month by month or year by year. The fleet program keeps an account for every machine with depreciation, repairs, diesel and tax, plus the cost per operating hour. Charges & helpers lists taxes, interest, helper wages and how much room the safety brake still leaves. This year's and last year's bookings are written to a file in the savegame folder with game month, group and amount: as a table for your spreadsheet and as a finished page with charts that opens in the browser. Items that are booked every few seconds, such as fuel and running costs, appear as a daily sum, otherwise the file would be unreadable after an hour.
+Where the money goes is what the farm PC shows: Ctrl+K switches it on, on foot or in a vehicle. Its cash book has a ranking of the largest items and the latest bookings, month by month or year by year. The fleet program keeps an account for every machine with depreciation, repairs, diesel and tax, plus the cost per operating hour. Charges & helpers lists taxes, interest, helper wages and how much room the safety brake still leaves. This year's and last year's bookings are written to a file in the savegame folder with game month, group and amount: as a table for your spreadsheet and as a finished page with charts that opens in the browser. Items that are booked every few seconds, such as fuel and running costs, appear as a daily sum, otherwise the file would be unreadable after an hour. Need your fleet outside the game, say for your own spreadsheet? Have a file written per farm: an XML for other programs plus an overview page with tiles, cost bars and a table that opens in the browser. In multiplayer every player gets their own farm's file on their own PC, while the server keeps all of them.
 
 You will find the settings in the ESC menu under Settings, tab Farm Economy. In multiplayer only admins can change them. The in-game help covers every part. Works on any map, including crops the base game does not know. Pair it with Farm Overview to get a year-on-year look at your finances, and its overview of fields, animals and storage shows up on the farm PC as well.
 
 PC/Mac only.
 
-Changelog 1.2.0.0:
-- Farm PC: Ctrl+K now opens a farm PC instead of the cash book window, in vehicles too. It runs Home, Cash book, Fleet, Charges & helpers and, when Farm Overview is loaded, the farm overview. Long lists scroll with the mouse wheel or the arrows at the side.
-- Fleet: every machine keeps its own account with depreciation, repairs, diesel, fleet tax and upkeep, for the current game year and since purchase. The list can be sorted by cost and shows the cost per operating hour. For machines that were on the farm before the update, the mod works out hours and depreciation since purchase. Machine accounts can be switched off in the settings.
-- Diesel used by a helper is booked to the right vehicle. Interest on savings is its own item in the cash book.
-- Cash book: tiny amounts below 10 € no longer clutter the list of latest bookings. The file in the savegame still has them.
-- Single player: cash book and year comparison always belong to your own farm.]]></en>
+Changelog 1.3.0.1:
+- Fleet file: if you want, the mod writes every vehicle and tool of a farm to an XML with category, owned or leased, age, hours, purchase price, current value, condition and repairs, plus brand, power, weight, tank contents, dirt, current use, hitch and position. With machine accounts on, their costs are in there too. An HTML page for the browser sits right next to it. The file is written on save and, depending on the setting, every 5, 15 or 60 minutes as well. Off by default; switch it on under Settings, Cash Book section. A new savegame needs to be saved once first, and in multiplayer the file arrives when the server saves.
+- In multiplayer the server stores the files of all farms in its modSettings folder, and each player gets their own farm's file in theirs.
+- Money types from other mods can be left out in modSettings/FS25_FarmEconomy/geldarten.xml, either just from the cash book or completely. The server writes the money types it has seen into the same file on save.
+- Settings: the scrollbar on the right of the Farm Economy tab can be dragged again.
+- Machine accounts: the daily upkeep from the shop is no longer counted. The game never charges it, so the account showed money that was never spent.
+- Farm PC: tiny amounts at the start of a year no longer fill the cost bars in the fleet view.
+- Helper wages: traffic vehicles from the Living Roads mod are now exempt. Before, the helper sometimes turned them down and they just stood there.
+- Safety brake: if the account holds at least 20 times the tax that is due, the daily cap is skipped. Adjustable under "Skip cap when balance is at least", set it to "never" for the old behaviour. Until now a well-off farm with little income got its taxes almost entirely waived.
+- Property tax and fleet tax are now really capped together at the month change. The fleet tax used to arrive up to 30 seconds later and often got nothing.
+
+Updating from 1.2: no new savegame needed, just replace the old ZIP. Cash book, machine accounts and settings carry over, and the new fleet file is off by default. Upkeep that was already booked stays in the machine accounts, there just won't be any more of it. In multiplayer the server and every player need 1.3.0.1. What is new: with a well-filled account the daily cap no longer applies. For the old behaviour, set "Skip cap when balance is at least" to "never". Key bindings are unchanged, patch 1.25.1 is still required.]]></en>
         <fr><![CDATA[Dans le jeu de base, l'argent ne compte plus après quelques récoltes. Économie Agricole rééquilibre les recettes et les dépenses.
 
 Les cultures et les produits de vos productions rapportent moins ; le lait, les animaux, le bois, les balles et les missions ne changent pas. Si vous le souhaitez, un mode automatique fait le point une fois par an sur ce que votre ferme gagne à l'hectare et ajuste le facteur de prix selon la difficulté choisie.
@@ -62,20 +74,26 @@ Côté dépenses, chaque véhicule et outil que vous possédez coûte un peu cha
 
 Désactivés par défaut : une consommation de carburant réglable librement, séparée entre travail et route, calculée si besoin à partir de la puissance du moteur et affichée au compteur ; des intérêts sur l'épargne, par paliers, sur le solde moins le prêt ; une vitesse de production pour toutes les productions ou par bâtiment.
 
-Un frein de sécurité évite de ruiner une partie : ce que le mod prélève par jour reste limité à une part des revenus habituels, et sous un solde minimum il ne prélève plus rien.
+Un frein de sécurité évite de ruiner une partie : ce que le mod prélève par jour reste limité à une part des revenus habituels, et sous un solde minimum il ne prélève plus rien. Avec une belle réserve en banque, en revanche, les taxes sont dues en entier.
 
-Le PC de la ferme montre où va l'argent : Ctrl+K l'allume, à pied comme en véhicule. Son livre de caisse présente un classement des plus gros postes et les dernières opérations, mois par mois ou année par année. Le parc tient un compte pour chaque machine avec la dépréciation, les réparations, le gazole et la taxe, ainsi que le coût par heure de travail. Charges et ouvriers regroupe les impôts, les intérêts, les salaires et la marge que laisse encore le frein de sécurité. Les opérations de l'année de jeu en cours et de la précédente sont écrites dans un fichier du dossier de sauvegarde avec le mois de jeu, le groupe et le montant : sous forme de tableau pour le tableur et sous forme de page avec graphiques qui s'ouvre dans le navigateur. Les postes comptabilisés à chaque seconde, comme le carburant et les frais courants, y figurent comme somme journalière, sinon le fichier deviendrait illisible au bout d'une heure.
+Le PC de la ferme montre où va l'argent : Ctrl+K l'allume, à pied comme en véhicule. Son livre de caisse présente un classement des plus gros postes et les dernières opérations, mois par mois ou année par année. Le parc tient un compte pour chaque machine avec la dépréciation, les réparations, le gazole et la taxe, ainsi que le coût par heure de travail. Charges et ouvriers regroupe les impôts, les intérêts, les salaires et la marge que laisse encore le frein de sécurité. Les opérations de l'année de jeu en cours et de la précédente sont écrites dans un fichier du dossier de sauvegarde avec le mois de jeu, le groupe et le montant : sous forme de tableau pour le tableur et sous forme de page avec graphiques qui s'ouvre dans le navigateur. Les postes comptabilisés à chaque seconde, comme le carburant et les frais courants, y figurent comme somme journalière, sinon le fichier deviendrait illisible au bout d'une heure. Pour exploiter le parc hors du jeu, le mod peut écrire un fichier par ferme : un XML lisible par d'autres programmes et, à côté, une page avec tuiles, barres de coûts et tableau à ouvrir dans le navigateur. En multijoueur, chacun reçoit sur son propre PC le fichier de sa ferme ; le serveur garde ceux de toutes les fermes.
 
 Les réglages se trouvent dans le menu ESC, Paramètres, onglet Économie Agricole ; en multijoueur, seuls les administrateurs peuvent les modifier. L'aide du jeu décrit chaque module. Compatible avec toutes les cartes. Avec le mod Aperçu de l'exploitation (Farm Overview), vous obtenez aussi une comparaison annuelle de vos finances, et son aperçu des champs, des animaux et des stocks apparaît aussi sur le PC de la ferme.
 
 PC/Mac uniquement.
 
-Changelog 1.2.0.0 :
-- PC de la ferme : Ctrl+K ouvre désormais un PC de la ferme à la place de la fenêtre du livre de caisse, aussi en véhicule. On y trouve Accueil, Livre de caisse, Parc, Charges et ouvriers et, si Farm Overview est chargé, l'aperçu de l'exploitation. Les longues listes défilent avec la molette ou avec les flèches sur le côté.
-- Parc : chaque machine tient son propre compte avec la dépréciation, les réparations, le gazole, la taxe de flotte et l'entretien, pour l'année de jeu en cours et depuis l'achat. La liste se trie par coût et indique le coût par heure de travail. Pour les machines déjà présentes avant la mise à jour, le mod recalcule les heures et la dépréciation depuis l'achat. Les comptes machines peuvent être désactivés dans les réglages.
-- Le gazole consommé par un ouvrier est imputé au bon véhicule. Les intérêts de l'épargne forment un poste à part dans le livre de caisse.
-- Livre de caisse : les très petits montants sous 10 € n'encombrent plus la liste des dernières opérations. Le fichier de la sauvegarde les conserve.
-- Solo : le livre de caisse et la comparaison annuelle sont toujours attribués à votre propre exploitation.]]></fr>
+Changelog 1.3.0.1 :
+- Fichier du parc : sur demande, le mod écrit tous les véhicules et outils d'une ferme dans un XML (catégorie, propriété ou leasing, âge, heures, prix d'achat, valeur actuelle, état, réparations, marque, puissance, poids, réservoirs, saleté, utilisation, attelage, position), avec les coûts des comptes machines s'ils sont activés. Une page HTML à ouvrir dans le navigateur l'accompagne. Écriture à chaque sauvegarde et, selon le réglage, toutes les 5, 15 ou 60 minutes. Désactivé par défaut, à activer dans les Paramètres, section Livre de caisse. Une nouvelle partie doit d'abord être sauvegardée une fois ; en multijoueur, le fichier arrive à la sauvegarde du serveur.
+- En multijoueur, le serveur range les fichiers de toutes les fermes dans son dossier modSettings ; chaque joueur reçoit celui de sa ferme dans le sien.
+- Les types d'argent d'autres mods peuvent être exclus dans modSettings/FS25_FarmEconomy/geldarten.xml, soit du livre de caisse seulement, soit entièrement. Le serveur y note à chaque sauvegarde les types qu'il a vus.
+- Paramètres : la barre de défilement à droite de l'onglet Économie Agricole fonctionne de nouveau.
+- Comptes machines : l'entretien journalier affiché en boutique n'est plus compté. Le jeu ne le prélève jamais, le compte affichait donc des dépenses qui n'ont jamais eu lieu.
+- PC de la ferme : en début d'année, les tout petits montants ne remplissent plus entièrement les barres de coûts du parc.
+- Salaires des ouvriers : les véhicules de circulation du mod Living Roads sont désormais exemptés. Avant, l'ouvrier les refusait parfois et ils restaient immobiles.
+- Frein de sécurité : si le compte contient au moins 20 fois la taxe due, le plafond journalier ne s'applique pas. Réglable sous « Ignorer le plafond si le solde atteint », « jamais » garde l'ancien comportement. Jusqu'ici, une exploitation bien dotée mais avec peu de revenus voyait ses taxes presque entièrement remises.
+- L'impôt foncier et la taxe de flotte sont désormais vraiment plafonnés ensemble au changement de mois. La taxe de flotte arrivait jusqu'à 30 secondes plus tard et repartait souvent sans rien.
+
+Mise à jour depuis la 1.2 : pas besoin de nouvelle partie, il suffit de remplacer l'ancien ZIP. Le livre de caisse, les comptes machines et les réglages sont conservés, le nouveau fichier du parc est désactivé par défaut. L'entretien déjà comptabilisé reste dans les comptes machines, il ne s'en ajoute simplement plus. En multijoueur, le serveur et tous les joueurs doivent avoir la 1.3.0.1. Nouveau : avec un compte bien garni, le plafond journalier ne s'applique plus. Pour l'ancien comportement, réglez « Ignorer le plafond si le solde atteint » sur « jamais ». Les touches ne changent pas, le patch 1.25.1 reste nécessaire.]]></fr>
     </description>
 
     <iconFilename>icon_mod.dds</iconFilename>
@@ -91,6 +109,7 @@ Changelog 1.2.0.0 :
 
     <extraSourceFiles>
         <sourceFile filename="AgrarOekonomie.lua"/>
+        <sourceFile filename="AOGeldarten.lua"/>
         <sourceFile filename="AOSettings.lua"/>
         <sourceFile filename="AOSettingsEvent.lua"/>
         <sourceFile filename="AOProduktionEvent.lua"/>
@@ -120,6 +139,9 @@ Changelog 1.2.0.0 :
         <sourceFile filename="AOHofPCFuhrpark.lua"/>
         <sourceFile filename="AOHofPCAbgaben.lua"/>
         <sourceFile filename="AOMaschinenMain.lua"/>
+        <sourceFile filename="AOFuhrparkExportEvent.lua"/>
+        <sourceFile filename="AOFuhrparkSeite.lua"/>
+        <sourceFile filename="AOFuhrparkExport.lua"/>
         <sourceFile filename="AOBerichtEvent.lua"/>
         <sourceFile filename="AOUIHelper.lua"/>
         <sourceFile filename="AOSettingsPage.lua"/>
@@ -209,6 +231,14 @@ Changelog 1.2.0.0 :
             <paragraph>
             <title text="$l10n_ao_help_buchDateiTitle" />
             <text text="$l10n_ao_help_buchDatei" />
+            </paragraph>
+            <paragraph>
+            <title text="$l10n_ao_help_fpDateiTitle" />
+            <text text="$l10n_ao_help_fpDatei" />
+            </paragraph>
+            <paragraph>
+            <title text="$l10n_ao_help_geldartenTitle" />
+            <text text="$l10n_ao_help_geldarten" />
             </paragraph>
             </page>
             <page id="fleetTaxHelp" title="$l10n_fs_help_pageTitle" iconSliceId="basicEconomy_spendingMoney">
@@ -928,6 +958,271 @@ Les coûts de réparation cumulés atteignent %d %% de la valeur du véhicule. U
             <en>On: hours, fuel, area and costs are counted for every vehicle and implement of the farm, giving cost per hour and per hectare. This does not change any costs.</en>
             <fr>Activé : heures, carburant, surface et coûts sont comptés pour chaque véhicule et outil de la ferme, d'où un coût par heure et par hectare. Aucun coût n'est modifié.</fr>
         </text>
+        <text name="ao_ui_fpExport">
+            <de>Fuhrpark-Datei je Hof</de>
+            <en>Fleet file per farm</en>
+            <fr>Fichier du parc par ferme</fr>
+        </text>
+        <text name="ao_ui_fpExport_t">
+            <de>Jeder Spieler bekommt eine XML und eine Übersicht als HTML mit allen Fahrzeugen und Geräten seines Hofs in seinen eigenen Ordner modSettings/FS25_FarmEconomy/Fuhrpark. Fremde Höfe sieht er nicht.</de>
+            <en>Every player gets an XML plus an HTML overview with all vehicles and tools of their own farm in their own modSettings/FS25_FarmEconomy/Fuhrpark folder. Other farms stay hidden.</en>
+            <fr>Chaque joueur reçoit un XML et un aperçu HTML avec tous les véhicules et outils de sa ferme dans son propre dossier modSettings/FS25_FarmEconomy/Fuhrpark. Les autres fermes restent invisibles.</fr>
+        </text>
+        <text name="ao_opt_fpAus">
+            <de>aus</de>
+            <en>off</en>
+            <fr>désactivé</fr>
+        </text>
+        <text name="ao_opt_fpSpeichern">
+            <de>beim Speichern</de>
+            <en>on save</en>
+            <fr>à la sauvegarde</fr>
+        </text>
+        <text name="ao_opt_fp5">
+            <de>alle 5 Minuten</de>
+            <en>every 5 minutes</en>
+            <fr>toutes les 5 minutes</fr>
+        </text>
+        <text name="ao_opt_fp15">
+            <de>alle 15 Minuten</de>
+            <en>every 15 minutes</en>
+            <fr>toutes les 15 minutes</fr>
+        </text>
+        <text name="ao_opt_fp60">
+            <de>jede Stunde</de>
+            <en>every hour</en>
+            <fr>toutes les heures</fr>
+        </text>
+        <text name="ao_opt_polsterNie">
+            <de>nie</de>
+            <en>never</en>
+            <fr>jamais</fr>
+        </text>
+        <text name="ao_opt_polster10">
+            <de>10-fache Abbuchung</de>
+            <en>10 times the charge</en>
+            <fr>10 fois le prélèvement</fr>
+        </text>
+        <text name="ao_opt_polster20">
+            <de>20-fache Abbuchung</de>
+            <en>20 times the charge</en>
+            <fr>20 fois le prélèvement</fr>
+        </text>
+        <text name="ao_opt_polster50">
+            <de>50-fache Abbuchung</de>
+            <en>50 times the charge</en>
+            <fr>50 fois le prélèvement</fr>
+        </text>
+        <text name="ao_help_geldartenTitle">
+            <de>Geldarten anderer Mods ausnehmen</de>
+            <en>Leaving out money types from other mods</en>
+            <fr>Exclure des types d'argent d'autres mods</fr>
+        </text>
+        <text name="ao_help_geldarten">
+            <de>Manche Mods buchen Geld unter eigenen Geldarten, etwa für eine Anbindung an eine Webseite. Solche Buchungen lassen sich übergehen. Dafür gibt es auf dem Server die Datei modSettings/FS25_FarmEconomy/geldarten.xml. Beim Speichern schreibt die Mod unter gesehen alle Geldarten hinein, die seit dem Start gebucht wurden, mit Namen, Anzahl und Summe. Den Namen oder die Statistik trägt man oben als Ausnahme ein, zum Beispiel &lt;ausnahme name="info_meineEinnahme" aus="kassenbuch"/&gt;. Mit aus="kassenbuch" fehlt die Buchung nur im Kassenbuch. Mit aus="alles" übergeht Farm Economy sie ganz, also auch im Jahresvergleich, bei den Maschinenkonten, beim Preisfaktor und bei der Bremse. Steht ein Name in der Liste mehrmals, etwa finance_other, gibt man zusätzlich die Statistik an: &lt;ausnahme name="finance_other" statistik="soldProducts" aus="kassenbuch"/&gt;. Die Liste wird beim Start und bei jedem Speichern neu gelesen. Ist die Datei durch einen Tippfehler nicht lesbar, lässt der Server sie unverändert, meldet das im Log und behält den letzten gültigen Stand. Im Einzelspieler zeigt aoGeldarten in der Konsole die Geldarten sofort und lädt die Liste neu. Allgemeine Namen wie other besser nicht eintragen, darunter laufen viele Buchungen des Grundspiels.</de>
+            <en>Some mods book money under money types of their own, for example to feed a website. Farm Economy can leave those bookings alone. The server has a file for that: modSettings/FS25_FarmEconomy/geldarten.xml. On every save the mod lists all money types booked since the start under gesehen, with name, count and total. Copy the name or the statistic up top as an exception, e.g. &lt;ausnahme name="info_myIncome" aus="kassenbuch"/&gt;. aus="kassenbuch" only keeps the booking out of the cash book. aus="alles" makes Farm Economy skip it everywhere: year comparison, machine accounts, price factor and safety brake. If a name shows up more than once in the list, like finance_other, add the statistic as well: &lt;ausnahme name="finance_other" statistik="soldProducts" aus="kassenbuch"/&gt;. The list is read at start and on every save. If a typo makes the file unreadable, the server leaves it as it is, logs a warning and keeps the last valid state. In single player, aoGeldarten in the console shows the money types right away and reloads the list. Better not enter generic names like other, lots of base game bookings use them.</en>
+            <fr>Certains mods enregistrent de l'argent sous leurs propres types, par exemple pour un site web. Économie Agricole peut les ignorer. Le serveur dispose pour cela du fichier modSettings/FS25_FarmEconomy/geldarten.xml. À chaque sauvegarde, le mod y liste sous gesehen tous les types d'argent utilisés depuis le démarrage, avec nom, nombre et total. Recopiez le nom ou la statistique en haut comme exception, par ex. &lt;ausnahme name="info_monRevenu" aus="kassenbuch"/&gt;. Avec aus="kassenbuch", l'opération manque seulement dans le livre de caisse ; avec aus="alles", le mod l'ignore partout : comparaison annuelle, comptes machines, facteur de prix et frein de sécurité. Si un nom apparaît plusieurs fois dans la liste, comme finance_other, ajoutez aussi la statistique : &lt;ausnahme name="finance_other" statistik="soldProducts" aus="kassenbuch"/&gt;. La liste est relue au démarrage et à chaque sauvegarde. Si une faute de frappe rend le fichier illisible, le serveur le laisse tel quel, le signale dans le journal et garde le dernier état valide. En solo, aoGeldarten dans la console affiche les types tout de suite et recharge la liste. Évitez les noms génériques comme other, beaucoup d'opérations du jeu de base les utilisent.</fr>
+        </text>
+        <text name="ao_help_fpDateiTitle">
+            <de>Fuhrpark-Datei je Hof</de>
+            <en>Fleet file per farm</en>
+            <fr>Fichier du parc par ferme</fr>
+        </text>
+        <text name="ao_help_fpDatei">
+            <de>Wer seinen Fuhrpark außerhalb des Spiels auswerten will, lässt sich ihn als Datei geben. Ein Admin stellt dazu in den Einstellungen unter Kassenbuch die Fuhrpark-Datei ein. Danach liegt bei jedem Spieler im eigenen Ordner modSettings/FS25_FarmEconomy/Fuhrpark eine XML mit seinem Hof, im Mehrspieler unter Mehrspieler/Hof_01.xml, im Einzelspieler unter dem Namen des Spielstands. Drin steht jedes Fahrzeug und Gerät mit Kategorie, eigen oder geleast, Alter, Betriebsstunden, Kaufpreis, Zeitwert, Zustand und Reparaturen, dazu Marke, Leistung, Gewicht, Tankinhalt, Verschmutzung, ob gerade jemand fährt, woran das Gerät hängt und wo es auf der Karte steht. Laufen die Maschinenkosten mit, kommen deren Konten für dieses Jahr, das Vorjahr und seit Beginn dazu. Daneben liegt eine HTML-Seite mit Kacheln, den Kosten je Maschine als Balken und einer Tabelle, ein Doppelklick öffnet sie im Browser. Jede Datei ist eine Momentaufnahme und wird beim nächsten Mal überschrieben. Neu geschrieben wird bei jedem Speichern und, je nach Einstellung, zusätzlich alle 5, 15 oder 60 Minuten. Sofort geht es mit aoFuhrparkExport in der Konsole. Ein neuer Spielstand muss allerdings einmal gespeichert sein, vorher gibt es keinen Ordner, in dem die Datei liegen könnte. Bis dahin schreibt auch der Minutentakt nichts. Im Mehrspieler kommt die Datei beim Spieler an, sobald der Server speichert oder sein Takt abläuft. Wer nicht warten will, tippt aoFuhrparkExport, dann fragt das Spiel beim Server nach. Wer ohne eigenen Hof als Zuschauer auf dem Server ist, bekommt keine Datei. Der Server legt außerdem alle Höfe in seinem eigenen modSettings-Ordner ab. Jeder Spieler bekommt nur seinen eigenen Hof.</de>
+            <en>If you want to analyse your fleet outside the game, you can have it as a file. An admin switches on the fleet file in the settings under Cash Book. From then on every player finds an XML for their farm in their own modSettings/FS25_FarmEconomy/Fuhrpark folder, in multiplayer as Mehrspieler/Hof_01.xml, in single player under the savegame's name. It lists every vehicle and tool with category, owned or leased, age, operating hours, purchase price, current value, condition and repairs, plus brand, power, weight, tank contents, dirt, whether someone is driving it, what it is hitched to and where it stands on the map. With machine costs switched on, their accounts for this year, last year and since the start come along too. Next to it sits an HTML page with tiles, the costs per machine as bars and a table; double-click to open it in your browser. Each file is a snapshot and gets overwritten next time. It is rewritten on every save and, depending on the setting, also every 5, 15 or 60 minutes. The console command aoFuhrparkExport does it right away. A brand-new savegame has to be saved once first, because until then there is no folder to put the file in, and the timer will not write anything either. In multiplayer, your file shows up whenever the server saves or its timer runs out; if you can't wait, type aoFuhrparkExport and the game asks the server for it. Spectators without a farm get no file. The server also keeps all farms in its own modSettings folder. Each player only ever gets their own farm.</en>
+            <fr>Pour analyser votre parc hors du jeu, vous pouvez l'obtenir sous forme de fichier. Un administrateur active le fichier du parc dans les réglages, rubrique livre de caisse. Chaque joueur trouve alors un XML de sa ferme dans son propre dossier modSettings/FS25_FarmEconomy/Fuhrpark : en multijoueur sous Mehrspieler/Hof_01.xml, en solo sous le nom de la sauvegarde. On y trouve chaque véhicule et outil avec catégorie, en propriété ou en leasing, âge, heures de service, prix d'achat, valeur actuelle, état et réparations, ainsi que la marque, la puissance, le poids, le contenu des réservoirs, la saleté, l'utilisation en cours, l'attelage et la position sur la carte. Si le suivi des coûts des machines est actif, ses comptes pour cette année, l'année précédente et depuis le début s'y ajoutent. À côté se trouve une page HTML avec des tuiles, les coûts par machine en barres et un tableau ; un double clic l'ouvre dans le navigateur. Chaque fichier est un instantané, écrasé à la fois suivante. Il est réécrit à chaque sauvegarde et, selon le réglage, aussi toutes les 5, 15 ou 60 minutes. La commande console aoFuhrparkExport le fait tout de suite. Une nouvelle partie doit d'abord être sauvegardée une fois : avant, il n'existe pas de dossier pour le fichier, et l'intervalle n'écrit rien non plus. En multijoueur, le fichier arrive quand le serveur sauvegarde ou quand son intervalle est écoulé ; pour ne pas attendre, tapez aoFuhrparkExport et le jeu le demande au serveur. Un spectateur sans ferme ne reçoit pas de fichier. Le serveur garde en plus toutes les fermes dans son propre dossier modSettings. Chaque joueur ne reçoit que sa propre ferme.</fr>
+        </text>
+        <text name="ao_fp_titel">
+            <de>Fuhrpark</de>
+            <en>Fleet</en>
+            <fr>Parc de machines</fr>
+        </text>
+        <text name="ao_fp_hofNr">
+            <de>Hof %s</de>
+            <en>Farm %s</en>
+            <fr>Ferme %s</fr>
+        </text>
+        <text name="ao_fp_tagZeit">
+            <de>Tag %s, %s</de>
+            <en>day %s, %s</en>
+            <fr>jour %s, %s</fr>
+        </text>
+        <text name="ao_fp_kZeitwert">
+            <de>Zeitwert der eigenen Fahrzeuge</de>
+            <en>Current value of owned vehicles</en>
+            <fr>Valeur actuelle des véhicules en propriété</fr>
+        </text>
+        <text name="ao_fp_kKauf">
+            <de>Kaufpreise</de>
+            <en>Purchase prices</en>
+            <fr>Prix d'achat</fr>
+        </text>
+        <text name="ao_fp_kAnzahl">
+            <de>Fahrzeuge und Geräte</de>
+            <en>Vehicles and tools</en>
+            <fr>Véhicules et outils</fr>
+        </text>
+        <text name="ao_fp_kGeleast">
+            <de>%s geleast</de>
+            <en>%s leased</en>
+            <fr>%s en leasing</fr>
+        </text>
+        <text name="ao_fp_kStunden">
+            <de>Betriebsstunden</de>
+            <en>Operating hours</en>
+            <fr>Heures de service</fr>
+        </text>
+        <text name="ao_fp_kKostenJahr">
+            <de>Kosten dieses Spieljahr</de>
+            <en>Costs this game year</en>
+            <fr>Coûts de cette année de jeu</fr>
+        </text>
+        <text name="ao_fp_kosten">
+            <de>Was die Maschinen dieses Spieljahr kosten</de>
+            <en>What the machines cost this game year</en>
+            <fr>Ce que coûtent les machines cette année de jeu</fr>
+        </text>
+        <text name="ao_fp_kostenHin">
+            <de>Die %s teuersten, aufgeteilt nach Kostenart. Rechts stehen die Summe und die Kosten je Betriebsstunde.</de>
+            <en>The %s most expensive, split by type of cost. On the right: the total and the cost per operating hour.</en>
+            <fr>Les %s plus chères, réparties par type de coût. À droite : le total et le coût par heure de service.</fr>
+        </text>
+        <text name="ao_fp_proStunde">
+            <de>/h</de>
+            <en>/h</en>
+            <fr>/h</fr>
+        </text>
+        <text name="ao_fp_sWert">
+            <de>Wertverlust</de>
+            <en>Depreciation</en>
+            <fr>Dépréciation</fr>
+        </text>
+        <text name="ao_fp_sRep">
+            <de>Reparaturen</de>
+            <en>Repairs</en>
+            <fr>Réparations</fr>
+        </text>
+        <text name="ao_fp_sSprit">
+            <de>Kraftstoff</de>
+            <en>Fuel</en>
+            <fr>Carburant</fr>
+        </text>
+        <text name="ao_fp_sUnterhalt">
+            <de>Unterhalt und Fuhrpark-Kosten</de>
+            <en>Upkeep and fleet costs</en>
+            <fr>Entretien et frais de parc</fr>
+        </text>
+        <text name="ao_fp_sLeasing">
+            <de>Leasing</de>
+            <en>Leasing</en>
+            <fr>Leasing</fr>
+        </text>
+        <text name="ao_fp_alle">
+            <de>Alle Fahrzeuge und Geräte</de>
+            <en>All vehicles and tools</en>
+            <fr>Tous les véhicules et outils</fr>
+        </text>
+        <text name="ao_fp_alleHin">
+            <de>Nach Kategorie sortiert. Kosten Jahr gilt für das laufende Spieljahr, Kosten gesamt für die Zeit seit Beginn der Erfassung.</de>
+            <en>Sorted by category. Costs year covers the current game year, costs total the time since tracking began.</en>
+            <fr>Triés par catégorie. Coûts année : l'année de jeu en cours ; coûts total : depuis le début du suivi.</fr>
+        </text>
+        <text name="ao_fp_alleHinOhne">
+            <de>Nach Kategorie sortiert. Kosten je Maschine gibt es, sobald in den Einstellungen die Maschinenkosten eingeschaltet sind.</de>
+            <en>Sorted by category. Costs per machine appear once machine costs are switched on in the settings.</en>
+            <fr>Triés par catégorie. Les coûts par machine apparaissent dès que le suivi des coûts des machines est activé dans les réglages.</fr>
+        </text>
+        <text name="ao_fp_spName">
+            <de>Fahrzeug</de>
+            <en>Vehicle</en>
+            <fr>Véhicule</fr>
+        </text>
+        <text name="ao_fp_spKat">
+            <de>Kategorie</de>
+            <en>Category</en>
+            <fr>Catégorie</fr>
+        </text>
+        <text name="ao_fp_spStatus">
+            <de>Status</de>
+            <en>Status</en>
+            <fr>Statut</fr>
+        </text>
+        <text name="ao_fp_spAlter">
+            <de>Alter</de>
+            <en>Age</en>
+            <fr>Âge</fr>
+        </text>
+        <text name="ao_fp_spStunden">
+            <de>Stunden</de>
+            <en>Hours</en>
+            <fr>Heures</fr>
+        </text>
+        <text name="ao_fp_spKauf">
+            <de>Kaufpreis</de>
+            <en>Purchase price</en>
+            <fr>Prix d'achat</fr>
+        </text>
+        <text name="ao_fp_spZeit">
+            <de>Zeitwert</de>
+            <en>Current value</en>
+            <fr>Valeur actuelle</fr>
+        </text>
+        <text name="ao_fp_spZustand">
+            <de>Zustand</de>
+            <en>Condition</en>
+            <fr>État</fr>
+        </text>
+        <text name="ao_fp_spRep">
+            <de>Reparaturen</de>
+            <en>Repairs</en>
+            <fr>Réparations</fr>
+        </text>
+        <text name="ao_fp_spKostenJahr">
+            <de>Kosten Jahr</de>
+            <en>Costs year</en>
+            <fr>Coûts année</fr>
+        </text>
+        <text name="ao_fp_spJeStunde">
+            <de>je Stunde</de>
+            <en>per hour</en>
+            <fr>par heure</fr>
+        </text>
+        <text name="ao_fp_spKostenGesamt">
+            <de>Kosten gesamt</de>
+            <en>Costs total</en>
+            <fr>Coûts total</fr>
+        </text>
+        <text name="ao_fp_eigen">
+            <de>eigen</de>
+            <en>owned</en>
+            <fr>propriété</fr>
+        </text>
+        <text name="ao_fp_geleast">
+            <de>geleast</de>
+            <en>leased</en>
+            <fr>leasing</fr>
+        </text>
+        <text name="ao_fp_monate">
+            <de>%s Mon.</de>
+            <en>%s mo.</en>
+            <fr>%s mois</fr>
+        </text>
+        <text name="ao_fp_summe">
+            <de>Summe</de>
+            <en>Total</en>
+            <fr>Total</fr>
+        </text>
+        <text name="ao_fp_leer">
+            <de>Auf diesem Hof stehen keine Fahrzeuge oder Geräte.</de>
+            <en>There are no vehicles or tools on this farm.</en>
+            <fr>Aucun véhicule ni outil sur cette ferme.</fr>
+        </text>
+        <text name="ao_fp_fuss">
+            <de>Momentaufnahme aus Farm Economy, erstellt am %s. Dieselben Zahlen stehen für andere Programme in der XML-Datei daneben.</de>
+            <en>Snapshot from Farm Economy, created %s. The same figures sit in the XML file next to this one, for other programs.</en>
+            <fr>Instantané de Farm Economy, créé le %s. Les mêmes chiffres se trouvent dans le fichier XML voisin, pour d'autres programmes.</fr>
+        </text>
         <text name="ao_buch_kredit">
             <de>Kredit</de>
             <en>Loan</en>
@@ -1122,6 +1417,16 @@ Les coûts de réparation cumulés atteignent %d %% de la valeur du véhicule. U
             <de>Höchstanteil der mittleren Tageseinnahmen, den die Mod pro Spieltag abbuchen darf.</de>
             <en>Maximum share of average daily income the mod may charge per day.</en>
             <fr>Part maximale du revenu journalier moyen que le mod peut prélever par jour.</fr>
+        </text>
+        <text name="ao_ui_bremsePolster">
+            <de>Deckel aussetzen bei Konto ab</de>
+            <en>Skip cap when balance is at least</en>
+            <fr>Ignorer le plafond si le solde atteint</fr>
+        </text>
+        <text name="ao_ui_bremsePolster_t">
+            <de>Hat der Hof mindestens so viel auf dem Konto, bucht die Mod die Steuern ohne Tagesdeckel ab. Die Notbremse gilt weiter.</de>
+            <en>If the farm has at least this much in the bank, taxes are charged without the daily cap. The emergency stop still applies.</en>
+            <fr>Si l'exploitation a au moins ce montant en banque, les taxes sont prélevées sans plafond journalier. L'arrêt d'urgence reste actif.</fr>
         </text>
         <text name="ao_ui_notbremseKonto">
             <de>Notbremse ab Kontostand</de>
@@ -1859,9 +2164,9 @@ Les coûts de réparation cumulés atteignent %d %% de la valeur du véhicule. U
             <fr>Frein de sécurité, impôt foncier, consommables</fr>
         </text>
         <text name="ao_help_bremse">
-            <de>Fuhrpark-Steuer und Grundsteuer sind die laufenden Abbuchungen dieser Mod, und für beide zusammen gibt es einen Deckel. An einem Spieltag dürfen sie höchstens den eingestellten Anteil deiner mittleren Tageseinnahmen kosten, ab Werk 25 Prozent. Werden beide am selben Tag fällig und reicht das Tagesbudget nicht für beide, kürzt die Bremse jeden Posten um denselben Anteil, also passend zu seiner Höhe. Keiner geht mehr leer aus, nur weil er zufällig als zweiter dran war. Rutscht dein Kontostand unter die Notbremse (Standard 50.000), wird gar nichts mehr abgebucht. Neu gekaufte Fahrzeuge bleiben für die eingestellte Karenz steuerfrei, Standard sind 3 Spielmonate. Was die Bremse streicht, ist weg und wird nicht nachgeholt. Hat sie gekürzt, kommt oben rechts eine Meldung mit dem erlassenen Betrag, und der Konsolenbefehl aoStatus zeigt die letzte Kürzung je Hof. Kreditzinsen, Käufe und Reparaturen in der Werkstatt fasst die Bremse nicht an.</de>
-            <en>Fleet tax and property tax are the recurring charges this mod makes, and they share one cap. Per in-game day they can take no more than the set share of your average daily income, 25 percent by default. If both are due on the same day and the daily budget can't cover both, each one is cut by the same proportion, so the bigger charge gives up more. Neither gets dropped entirely just because it happened to come second. Below the emergency stop balance (default 50,000) nothing is charged at all. A newly bought vehicle stays tax free for the set grace period, which defaults to 3 in-game months. Whatever the brake cuts is gone for good and not charged later. Whenever it steps in, a notification in the top right shows the amount waived, and the console command aoStatus lists the last cut for each farm. Loan interest, purchases and workshop repairs are not affected.</en>
-            <fr>La taxe de flotte et l'impôt foncier sont les prélèvements récurrents de ce mod, et ils partagent un même plafond. Par jour de jeu, ensemble, ils ne peuvent pas dépasser la part réglée de votre revenu journalier moyen (25 pour cent par défaut). Si les deux tombent le même jour et que le budget du jour ne suffit pas, chacun est réduit dans la même proportion, au prorata de son montant ; aucun n'est sacrifié simplement parce qu'il passait en second. Quand le solde descend sous l'arrêt d'urgence, fixé à 50 000 par défaut, plus rien n'est prélevé. Un véhicule neuf reste exonéré pendant le délai de grâce réglé, 3 mois de jeu par défaut. Ce que le frein retient est abandonné, rien n'est rattrapé plus tard. À chaque réduction, une notification en haut à droite indique le montant remis, et la commande console aoStatus affiche la dernière réduction pour chaque exploitation. Le frein ne s'applique ni aux intérêts de prêt, ni aux achats, ni aux réparations à l'atelier.</fr>
+            <de>Fuhrpark-Steuer und Grundsteuer sind die laufenden Abbuchungen dieser Mod, und für beide zusammen gibt es einen Deckel. An einem Spieltag dürfen sie höchstens den eingestellten Anteil deiner mittleren Tageseinnahmen kosten, ab Werk 25 Prozent. Werden beide am selben Tag fällig und reicht das Tagesbudget nicht für beide, kürzt die Bremse jeden Posten um denselben Anteil, also passend zu seiner Höhe. Keiner geht mehr leer aus, nur weil er zufällig als zweiter dran war. Liegt auf dem Konto ein Vielfaches der fälligen Abbuchung, ab Werk das 20-Fache, setzt der Tagesdeckel aus. Dann bringt die Steuer den Hof nicht in Not. Rutscht dein Kontostand unter die Notbremse (Standard 50.000), wird gar nichts mehr abgebucht. Neu gekaufte Fahrzeuge bleiben für die eingestellte Karenz steuerfrei, Standard sind 3 Spielmonate. Was die Bremse streicht, ist weg und wird nicht nachgeholt. Hat sie gekürzt, kommt oben rechts eine Meldung mit dem erlassenen Betrag, und der Konsolenbefehl aoStatus zeigt die letzte Kürzung je Hof. Kreditzinsen, Käufe und Reparaturen in der Werkstatt fasst die Bremse nicht an.</de>
+            <en>Fleet tax and property tax are the recurring charges this mod makes, and they share one cap. Per in-game day they can take no more than the set share of your average daily income, 25 percent by default. If both are due on the same day and the daily budget can't cover both, each one is cut by the same proportion, so the bigger charge gives up more. Neither gets dropped entirely just because it happened to come second. If the account holds a multiple of the charge that is due, 20 times by default, the daily cap is skipped, since the farm can carry it easily. Below the emergency stop balance (default 50,000) nothing is charged at all. A newly bought vehicle stays tax free for the set grace period, which defaults to 3 in-game months. Whatever the brake cuts is gone for good and not charged later. Whenever it steps in, a notification in the top right shows the amount waived, and the console command aoStatus lists the last cut for each farm. Loan interest, purchases and workshop repairs are not affected.</en>
+            <fr>La taxe de flotte et l'impôt foncier sont les prélèvements récurrents de ce mod, et ils partagent un même plafond. Par jour de jeu, ensemble, ils ne peuvent pas dépasser la part réglée de votre revenu journalier moyen (25 pour cent par défaut). Si les deux tombent le même jour et que le budget du jour ne suffit pas, chacun est réduit dans la même proportion, au prorata de son montant ; aucun n'est sacrifié simplement parce qu'il passait en second. Si le compte contient un multiple du montant dû, 20 fois par défaut, le plafond journalier ne s'applique pas, l'exploitation pouvant alors le supporter sans peine. Quand le solde descend sous l'arrêt d'urgence, fixé à 50 000 par défaut, plus rien n'est prélevé. Un véhicule neuf reste exonéré pendant le délai de grâce réglé, 3 mois de jeu par défaut. Ce que le frein retient est abandonné, rien n'est rattrapé plus tard. À chaque réduction, une notification en haut à droite indique le montant remis, et la commande console aoStatus affiche la dernière réduction pour chaque exploitation. Le frein ne s'applique ni aux intérêts de prêt, ni aux achats, ni aux réparations à l'atelier.</fr>
         </text>
         <text name="ao_help_gsTitle">
             <de>Grundsteuer</de>
