@@ -8,6 +8,3 @@ veroeffentlichung_*.txt
 *.tmp
 __pycache__/
 _vorschau_breit.*
-_hofpc_vorschau.png
-_anschreiben_portal.txt
-beitrag_*.txt

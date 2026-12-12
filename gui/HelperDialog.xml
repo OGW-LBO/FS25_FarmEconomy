@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<GUI name="FarmEconomyHelperDialog" onOpen="onOpen" onClose="onClose">
+    <GuiElement profile="newLayer" />
+    <Bitmap profile="dialogFullscreenBg" id="dialogBg" />
+
+    <GuiElement profile="fs25_dialogBg" id="dialogElement" size="1240px 780px">
+        <ThreePartBitmap profile="fs25_dialogBgMiddle" />
+        <ThreePartBitmap profile="fs25_dialogBgTop" />
+        <ThreePartBitmap profile="fs25_dialogBgBottom" />
+
+        <GuiElement profile="fs25_dialogContentContainer">
+            <Text profile="dialogTitle" id="dialogTitleElement" position="0px -25px" text="$l10n_hl_menuTitle" />
+
+            <Text profile="fs25_dialogText" id="adminHint" position="0px -62px" text="$l10n_ao_ui_nurAdmin" />
+
+            <ScrollingLayout profile="fs25_settingsLayout" id="settingsLayout" position="0px -90px" size="1150px 625px">
+
+                <Bitmap profile="helperDialogRow">
+                    <BinaryOption profile="fs25_settingsBinaryOption" onClick="onClickSwitch" id="enabledOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mAktiv" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickChoice" id="modeOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mModus" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickChoice" id="difficultyOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mSchwierigkeit" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickChoice" id="levelOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mStufe" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickPrice" id="fixedWageOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mFestLohn" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <BinaryOption profile="fs25_settingsBinaryOption" onClick="onClickSwitch" id="randomOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mZufall" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <BinaryOption profile="fs25_settingsBinaryOption" onClick="onClickSwitch" id="freeOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mGratis" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <BinaryOption profile="fs25_settingsBinaryOption" onClick="onClickSwitch" id="successOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mNurErfolg" />
+                </Bitmap>
+
+                <Text profile="fs25_settingsSectionHeader" name="sectionHeader" text="$l10n_hl_secPreise" />
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickPrice" id="lightOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mPreisLeicht" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickPrice" id="mediumOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mPreisMittel" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickPrice" id="groundOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mPreisBoden" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickPrice" id="baleOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mPreisPressen" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickPrice" id="harvestOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mPreisDreschen" />
+                </Bitmap>
+
+                <Bitmap profile="helperDialogRow">
+                    <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickPrice" id="chopOption" />
+                    <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_hl_mPreisHaeckseln" />
+                </Bitmap>
+
+            </ScrollingLayout>
+        </GuiElement>
+
+        <BoxLayout profile="fs25_dialogButtonBox" size="1150px 60px">
+            <Button profile="buttonBack" onClick="onClickBack" id="closeButton" />
+        </BoxLayout>
+    </GuiElement>
+
+    <GUIProfiles>
+        <Profile name="helperDialogRow" extends="fs25_multiTextOptionContainer">
+            <size value="1150px 34px" />
+        </Profile>
+    </GUIProfiles>
+</GUI>

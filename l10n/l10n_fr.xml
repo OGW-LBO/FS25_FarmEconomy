@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="ao_help_category" text="Économie Agricole"/>
+        <text name="fs_meldungMonat" text="Taxe de flotte : %s véhicules, -%s (mensuel)"/>
+        <text name="fs_meldungJahr" text="Taxe de flotte : %s véhicules, -%s (annuel)"/>
+        <text name="fs_infoLabel" text="Taxe/frais"/>
+        <text name="fs_help_pageTitle" text="Taxe De Flotte"/>
+        <text name="fs_help_intro" text="Un véhicule ou un outil vous appartenant coûte aussi après l'achat, à l'image de la taxe, de l'assurance et de l'entretien dans la vie réelle. Ces coûts récurrents dépendent de la valeur du véhicule, sont prélevés chaque mois ou chaque année et figurent dans le bilan financier."/>
+        <text name="fs_help_configTitle" text="Configuration"/>
+        <text name="fs_help_config" text="Le plus simple : menu ESC, Paramètres, onglet Économie Agricole. Sinon, passez par le fichier FS25_FarmEconomy_Settings.xml du dossier de la sauvegarde ou par la console en jeu avec aoConfig fuhrpark.Nom Valeur. aoStatus donne un aperçu, fsVehicle le coût du véhicule actuel. Toute modification compte aussitôt, est enregistrée et partagée en multijoueur."/>
+        <text name="fs_help_valuesTitle" text="Réglages principaux"/>
+        <text name="fs_help_values" text="billingMode : 0 = mensuel, 1 = annuel. taxRatePerYear et upkeepRatePerYear donnent la part de la valeur du véhicule par an, 0.02 = 2 pour cent. ownedOnly exclut le matériel en leasing ; avec useResaleValue, on part de la valeur de revente et non du prix d'achat. Les remises pour véhicules inutilisés ou sous abri s'appellent rabattRuhend et rabattUnterstand, et rabattMinAnteil fixe la part minimale due malgré elles. Enfin, minCostPerVehicleMonth est le coût minimum par véhicule."/>
+        <text name="fs_help_rabattTitle" text="Remises : machines inutilisées et abri"/>
+        <text name="fs_help_rabatt" text="Pourquoi des remises ? Taxer la simple possession pénaliserait ceux qui collectionnent les machines, or un hangar bien rempli fait partie d'une ferme. Une machine qui n'a pas travaillé du tout pendant la période paie donc moins, tout comme celle garée dans un hangar ou sous un abri. Les deux remises se cumulent, mais une part minimale réglable reste toujours due. Le mod sait si une machine a travaillé grâce à ses heures de service ; pour l'emplacement, c'est le moment de la facturation qui compte. Un engin utilisé tous les jours paie toujours le taux plein. Du gros matériel pour peu de travail ne devient pas rentable pour autant, alors qu'un nouveau hangar fait baisser durablement les coûts récurrents."/>
+        <text name="ro_faktor" text="Facteur de réparation"/>
+        <text name="ro_reparatur" text="Réparation"/>
+        <text name="ro_bisher" text="Réparations effectuées"/>
+        <text name="ro_stunden" text="Heures de service"/>
+        <text name="ro_restwert" text="Valeur de revente"/>
+        <text name="ro_hinweis" text="Avertissement"/>
+        <text name="ro_teuer" text="Entretien de plus en plus cher"/>
+        <text name="ro_unwirtschaftlich" text="Envisagez un remplacement"/>
+        <text name="ro_meldungWarnung" text="%s : l'entretien devient cher."/>
+        <text name="ro_meldungKritisch" text="%s : la prochaine réparation n'est plus rentable. Envisagez un remplacement."/>
+        <text name="ro_werkstatt_kritisch" text="%s&#10;Les coûts de réparation cumulés atteignent %s de la valeur du véhicule. Un remplacement est probablement moins cher que de continuer à réparer."/>
+        <text name="ro_help_pageTitle" text="Économie De Réparation"/>
+        <text name="ro_help_intro" text="Plus un véhicule sert, plus sa réparation coûte cher : les heures de service comptent, tout comme le nombre de réparations déjà faites. Lorsqu'il n'est plus rentable, le mod vous prévient dans la boîte d'info, par un message à l'écran et à l'atelier."/>
+        <text name="ro_help_configTitle" text="Configuration"/>
+        <text name="ro_help_config" text="Les réglages se trouvent dans le menu ESC, sous Paramètres, onglet Économie Agricole. Vous pouvez aussi passer par le fichier FS25_FarmEconomy_Settings.xml du dossier de la sauvegarde, ou en jeu par la console avec aoConfig reparatur.Nom Valeur. Pour le véhicule actuel, roStatus affiche ses valeurs."/>
+        <text name="ro_help_valuesTitle" text="Réglages principaux"/>
+        <text name="ro_help_values" text="La hausse des coûts selon les heures de service dépend de referenzStunden et faktorStunden. faktorProReparatur fixe la hausse par réparation, faktorMax sert de plafond. tempoSchaden et tempoLack règlent la vitesse d'usure, tandis que warnStunden et kritischStunden déterminent les seuils des avertissements."/>
+        <text name="ro_help_noteTitle" text="Remarque"/>
+        <text name="ro_help_note" text="Évitez de l'associer à un autre mod qui modifie les coûts de réparation ou la vitesse d'usure."/>
+        <text name="hl_stufeAzubi" text="Apprenti"/>
+        <text name="hl_stufeQuer" text="Reconverti"/>
+        <text name="hl_stufeAusgelernt" text="Qualifié"/>
+        <text name="hl_stufeEigen" text="Salaire perso"/>
+        <text name="hl_keineHelfer" text="Aucun ouvrier disponible à ce salaire."/>
+        <text name="hl_keineHelferFest" text="Aucun ouvrier pour '%s' à %s, il en demande environ %s."/>
+        <text name="hl_eingestelltFest" text="Ouvrier engagé : '%s' pour %s."/>
+        <text name="hl_taskLeicht" text="Fauchage/andainage"/>
+        <text name="hl_taskMittel" text="Semis/fertilisation"/>
+        <text name="hl_taskBoden" text="Travail du sol"/>
+        <text name="hl_taskPressen" text="Pressage"/>
+        <text name="hl_taskDreschen" text="Récolte"/>
+        <text name="hl_taskHaeckseln" text="Ensilage/foresterie"/>
+        <text name="hl_taskStandard" text="Travail"/>
+        <text name="input_HL_TOGGLE" text="Menu ouvriers on/off"/>
+        <text name="hl_menuTitle" text="Marché des aides"/>
+        <text name="hl_secPreise" text="Salaire habituel par travail  (prix fixe seulement)"/>
+        <text name="hl_mAktiv" text="Activer le système d'ouvriers"/>
+        <text name="hl_mModus" text="Comment payer ?"/>
+        <text name="hl_mStunde" text="À l'heure (en continu)"/>
+        <text name="hl_mFest" text="Prix fixe par mission"/>
+        <text name="hl_mSchwierigkeit" text="Niveau de prix (prix fixe)"/>
+        <text name="hl_diffAuto" text="Auto (économie du jeu)"/>
+        <text name="hl_diffLeicht" text="Facile (bon marché)"/>
+        <text name="hl_diffNormal" text="Normal"/>
+        <text name="hl_diffSchwer" text="Difficile (cher)"/>
+        <text name="hl_diffEigen" text="Perso"/>
+        <text name="hl_mStufe" text="Compétence (à l'heure seulement)"/>
+        <text name="hl_mFestLohn" text="Votre offre par mission"/>
+        <text name="hl_mZufall" text="L'ouvrier peut refuser (aléatoire)"/>
+        <text name="hl_mNurErfolg" text="Prix fixe seulement si mission terminée"/>
+        <text name="hl_mGratis" text="Carburant et intrants gratuits aussi"/>
+        <text name="hl_mPreisLeicht" text="Fauchage / andainage / fanage"/>
+        <text name="hl_mPreisMittel" text="Semis / fertilisation / pulvérisation"/>
+        <text name="hl_mPreisBoden" text="Labour / décompactage"/>
+        <text name="hl_mPreisPressen" text="Pressage de balles"/>
+        <text name="hl_mPreisDreschen" text="Récolte (moissonneuse)"/>
+        <text name="hl_mPreisHaeckseln" text="Ensilage / foresterie"/>
+        <text name="hl_optAzubi" text="Apprenti (bon marché)"/>
+        <text name="hl_optQuer" text="Reconverti (normal)"/>
+        <text name="hl_optAusgelernt" text="Qualifié (cher)"/>
+        <text name="hl_optEigen" text="Valeur perso"/>
+        <text name="hl_eingestelltStunde" text="Ouvrier engagé : %s (salaire horaire x%s)."/>
+        <text name="hl_bezahlt" text="Ouvrier payé : %s."/>
+        <text name="hl_abgebrochen" text="Mission interrompue, aucun salaire n'est dû."/>
+        <text name="hl_helpT1" text="Ouvriers : aperçu"/>
+        <text name="hl_helpP1" text="Vous fixez vous-même ce que gagne un ouvrier du jeu. Reste à savoir si quelqu'un accepte ce salaire, et ça, c'est le marché du travail qui le décide. À vous de choisir entre payer moins et attendre, ou payer plus pour avoir quelqu'un."/>
+        <text name="hl_helpP1b" text="Le salaire normal des ouvriers du jeu est complètement coupé ; seul votre système compte, rien n'est donc prélevé deux fois. Dans les finances, les coûts restent rangés dans les salaires."/>
+        <text name="hl_helpT2" text="Ouvriers : menu et commandes"/>
+        <text name="hl_helpP2" text="Les réglages essentiels sont dans le menu ESC, onglet Économie Agricole, section Marché du travail des ouvriers. Alt+H ouvre la fenêtre complète des ouvriers, avec Votre offre par mission et les prix indicatifs sous Salaire habituel par travail. Si la touche ne fait rien, un autre mod l'occupe sans doute déjà : réattribuez-la dans les paramètres de commandes (cherchez ouvriers) ou lancez la commande console hlMenu."/>
+        <text name="hl_helpP2b" text="À la souris, cliquez sur les flèches à gauche et à droite d'un champ. Au clavier, les flèches haut et bas choisissent la ligne, gauche et droite changent la valeur. Tout est enregistré aussitôt et, en multijoueur, synchronisé avec le serveur. Là, seuls les administrateurs peuvent modifier les valeurs ; pour les autres, la fenêtre reste verrouillée."/>
+        <text name="hl_helpP2c" text="Tout se fait aussi en console : hlMenu ouvre la fenêtre, hlStatus affiche toutes les valeurs, hlConfig nom valeur modifie un réglage et hlTest tire dix fois la disponibilité, pour essayer."/>
+        <text name="hl_helpT3" text="Ouvriers : paiement"/>
+        <text name="hl_helpP3" text="Il existe deux modes de paiement. Vous passez de l'un à l'autre dans l'onglet sous Mode de paiement, ou dans la fenêtre des ouvriers sous Comment payer ?"/>
+        <text name="hl_helpP3b" text="En salaire horaire, la paie court pendant le travail, comme dans le jeu de base. Son montant dépend du Niveau de salaire, appelé Compétence (à l'heure seulement) dans la fenêtre des ouvriers. Un Apprenti revient bon marché, environ 0,6x ; un Reconverti coûte le prix normal, 1,0x ; un Qualifié est cher, environ 1,6x. Avec Valeur perso, Salaire personnalisé dans l'onglet, c'est votre propre facteur qui s'applique."/>
+        <text name="hl_helpP3c" text="Avec Prix fixe par mission, plus de salaire courant : vous payez un montant fixe, prélevé seulement quand la mission se termine. Ce montant se règle sous Votre offre par mission. Le prix est figé au moment de l'embauche ; si vous modifiez le réglage ensuite, cette mission n'est pas concernée."/>
+        <text name="hl_helpP3d" text="Et si l'ouvrier s'arrête en route ? L'option Prix fixe seulement si la mission est terminée, activée par défaut, fait que vous ne payez qu'un travail fini : champ terminé ou silo vide. Si vous le congédiez avant, s'il reste bloqué ou abandonne, faute de carburant ou de semences par exemple, la mission ne coûte rien et un message vous le signale. Pour payer le prix fixe dans tous les cas, désactivez l'option. Le salaire horaire n'est pas concerné, il court pendant le travail."/>
+        <text name="hl_helpT4" text="Ouvriers : marché et options"/>
+        <text name="hl_helpP4" text="Activez Disponibilité aléatoire, ou L'ouvrier peut refuser (aléatoire) dans la fenêtre des ouvriers, et le salaire demandé varie au hasard. Votre offre est au-dessus ? Un ouvrier arrive. En dessous, personne n'est disponible pour le moment. Une offre basse fait des économies mais vous fait souvent attendre ; une offre généreuse trouve presque toujours preneur, pour plus cher."/>
+        <text name="hl_helpP4b" text="En prix fixe, le juste prix dépend de la tâche. Fauchage ou andainage sont des travaux légers, donc bon marché ; récolte ou ensilage sont lourds et chers. Niveau de prix (prix fixe) ajuste le tout. Auto suit la difficulté économique de votre partie, facile, normal ou difficile. Sinon, choisissez Facile, Normal ou Difficile, ou bien Perso pour régler vous-même les prix par tâche."/>
+        <text name="hl_helpP4c" text="Encore une option : Consommables gratuits pendant le travail de l'ouvrier, ou Carburant et intrants gratuits aussi dans la fenêtre des ouvriers. Le carburant, les semences et l'engrais ne coûtent alors rien, tant que c'est le véhicule de l'ouvrier ou l'un de ses outils qui les consomme. Vos propres pleins et achats restent payants. Le mod entier fonctionne en multijoueur : le serveur fait foi, il envoie les réglages à tous les joueurs, et seuls les administrateurs peuvent les modifier."/>
+        <text name="input_AO_BUCH" text="Ouvrir la tablette de la ferme"/>
+        <text name="ao_buch_zeitraum" text="Période"/>
+        <text name="ao_buch_ansicht" text="Affichage"/>
+        <text name="ao_buch_vonBis" text="%s à %s"/>
+        <text name="ao_buch_ansMonat" text="Mois"/>
+        <text name="ao_buch_ansJahr" text="Année"/>
+        <text name="ao_buch_vglMonat" text="Par rapport à %s : %s."/>
+        <text name="ao_buch_vglJahr" text="Par rapport aux mêmes mois de l'%s : %s."/>
+        <text name="ao_buch_vglEin" text="revenus %s"/>
+        <text name="ao_buch_vglAus" text="dépenses %s"/>
+        <text name="ao_buch_fussDatei" text="Les opérations de cette année et de l'année précédente sont aussi enregistrées, avec graphiques, dans un fichier du dossier de sauvegarde."/>
+        <text name="ao_buch_letzte" text="Dernières opérations"/>
+        <text name="ao_buch_tagessumme" text="somme du jour"/>
+        <text name="ao_buch_leer" text="Rien d'enregistré pour l'instant. Dès que l'argent bouge, cela apparaît ici."/>
+        <text name="ao_buch_titel" text="Livre de caisse"/>
+        <text name="ao_buch_saldo" text="Solde"/>
+        <text name="ao_buch_ein" text="Revenus"/>
+        <text name="ao_buch_aus" text="Dépenses"/>
+        <text name="ao_buch_inv" text="Investissements"/>
+        <text name="ao_buch_buchungen" text="opérations"/>
+        <text name="ao_buch_jahr" text="Année %s"/>
+        <text name="ao_buch_monate" text="Mois par mois"/>
+        <text name="ao_buch_monateHin" text="Les investissements sont séparés pour qu'un achat de machine ne ressemble pas aux frais courants."/>
+        <text name="ao_buch_saldoMon" text="Solde par mois"/>
+        <text name="ao_buch_saldoHin" text="Revenus moins dépenses moins investissements."/>
+        <text name="ao_buch_plus" text="Excédent"/>
+        <text name="ao_buch_minus" text="Déficit"/>
+        <text name="ao_buch_weg" text="Où part l'argent"/>
+        <text name="ao_buch_wegHin" text="Dépenses et investissements par groupe, les plus gros d'abord."/>
+        <text name="ao_buch_laufend" text="Dépenses courantes"/>
+        <text name="ao_buch_her" text="D'où vient l'argent"/>
+        <text name="ao_buch_herHin" text="Revenus par groupe."/>
+        <text name="ao_buch_konto" text="Solde du compte"/>
+        <text name="ao_buch_kontoHin" text="Solde après chaque opération, dans l'ordre du fichier."/>
+        <text name="ao_buch_topAus" text="Les plus grosses dépenses"/>
+        <text name="ao_buch_topEin" text="Les plus gros revenus"/>
+        <text name="ao_buch_topHin" text="Opérations individuelles, pas de sommes journalières."/>
+        <text name="ao_buch_alle" text="Tous les chiffres en tableau (groupe par mois)"/>
+        <text name="ao_buch_spZeit" text="Moment"/>
+        <text name="ao_buch_spGruppe" text="Groupe"/>
+        <text name="ao_buch_spBetrag" text="Montant"/>
+        <text name="ao_buch_spGesamt" text="Total"/>
+        <text name="ao_buch_fuss" text="Généré par Économie Agricole. Les sommes journalières regroupent carburant, semences, engrais et frais courants d'une journée de jeu ; le jeu ne transmet pas quelle marchandise a été vendue."/>
+        <text name="ao_sec_buch" text="Économie Agricole : livre de caisse"/>
+        <text name="ao_ui_buchAktiv" text="Écrire le livre de caisse dans un fichier"/>
+        <text name="ao_ui_buchAktiv_t" text="Activé : chaque mouvement d'argent est écrit dans un fichier du dossier de sauvegarde, à côté de farms.xml."/>
+        <text name="ao_ui_buchSchwelle" text="Ligne propre à partir de"/>
+        <text name="ao_ui_buchSchwelle_t" text="Les montants plus petits apparaissent comme une somme par jour de jeu et catégorie. 0 écrit chaque opération séparément."/>
+        <text name="ao_ui_mkAktiv" text="Suivre les coûts des machines"/>
+        <text name="ao_ui_mkAktiv_t" text="Activé : heures, carburant, surface et coûts sont comptés pour chaque véhicule et outil de la ferme, d'où un coût par heure et par hectare. Aucun coût n'est modifié."/>
+        <text name="ao_ui_fpExport" text="Fichier du parc par ferme"/>
+        <text name="ao_ui_fpExport_t" text="Chaque joueur reçoit un XML et un aperçu HTML avec tous les véhicules et outils de sa ferme dans son propre dossier modSettings/FS25_FarmEconomy/Fuhrpark. Les autres fermes restent invisibles."/>
+        <text name="ao_opt_fpAus" text="désactivé"/>
+        <text name="ao_opt_fpSpeichern" text="à la sauvegarde"/>
+        <text name="ao_opt_fp5" text="toutes les 5 minutes"/>
+        <text name="ao_opt_fp15" text="toutes les 15 minutes"/>
+        <text name="ao_opt_fp60" text="toutes les heures"/>
+        <text name="ao_opt_polsterNie" text="jamais"/>
+        <text name="ao_opt_polster10" text="10 fois le prélèvement"/>
+        <text name="ao_opt_polster20" text="20 fois le prélèvement"/>
+        <text name="ao_opt_polster50" text="50 fois le prélèvement"/>
+        <text name="ao_help_geldartenTitle" text="Exclure des types d'argent d'autres mods"/>
+        <text name="ao_help_geldarten" text="Certains mods enregistrent de l'argent sous leurs propres types, par exemple pour un site web. Économie Agricole peut les ignorer. Le serveur dispose pour cela du fichier modSettings/FS25_FarmEconomy/geldarten.xml. À chaque sauvegarde, le mod y liste sous gesehen tous les types d'argent utilisés depuis le démarrage, avec nom, nombre et total. Recopiez le nom ou la statistique en haut comme exception, par ex. &lt;ausnahme name=&quot;info_monRevenu&quot; aus=&quot;kassenbuch&quot;/&gt;. Avec aus=&quot;kassenbuch&quot;, l'opération manque seulement dans le livre de caisse ; avec aus=&quot;alles&quot;, le mod l'ignore partout : comparaison annuelle, comptes machines, facteur de prix et frein de sécurité. Si un nom apparaît plusieurs fois dans la liste, comme finance_other, ajoutez aussi la statistique : &lt;ausnahme name=&quot;finance_other&quot; statistik=&quot;soldProducts&quot; aus=&quot;kassenbuch&quot;/&gt;. La liste est relue au démarrage et à chaque sauvegarde. Si une faute de frappe rend le fichier illisible, le serveur le laisse tel quel, le signale dans le journal et garde le dernier état valide. En solo, aoGeldarten dans la console affiche les types tout de suite et recharge la liste. Évitez les noms génériques comme other, beaucoup d'opérations du jeu de base les utilisent."/>
+        <text name="ao_help_fpDateiTitle" text="Fichier du parc par ferme"/>
+        <text name="ao_help_fpDatei" text="Pour analyser votre parc hors du jeu, vous pouvez l'obtenir sous forme de fichier. Un administrateur active le fichier du parc dans les réglages, rubrique livre de caisse. Chaque joueur trouve alors un XML de sa ferme dans son propre dossier modSettings/FS25_FarmEconomy/Fuhrpark : en multijoueur sous Mehrspieler/Hof_01.xml, en solo sous le nom de la sauvegarde. On y trouve chaque véhicule et outil avec catégorie, en propriété ou en leasing, âge, heures de service, prix d'achat, valeur actuelle, état et réparations, ainsi que la marque, la puissance, le poids, le contenu des réservoirs, la saleté, l'utilisation en cours, l'attelage et la position sur la carte. Si le suivi des coûts des machines est actif, ses comptes pour cette année, l'année précédente et depuis le début s'y ajoutent. À côté se trouve une page HTML avec des tuiles, les coûts par machine en barres et un tableau ; un double clic l'ouvre dans le navigateur. Chaque fichier est un instantané, écrasé à la fois suivante. Il est réécrit à chaque sauvegarde et, selon le réglage, aussi toutes les 5, 15 ou 60 minutes. La commande console aoFuhrparkExport le fait tout de suite. Une nouvelle partie doit d'abord être sauvegardée une fois : avant, il n'existe pas de dossier pour le fichier, et l'intervalle n'écrit rien non plus. En multijoueur, le fichier arrive quand le serveur sauvegarde ou quand son intervalle est écoulé ; pour ne pas attendre, tapez aoFuhrparkExport et le jeu le demande au serveur. Un spectateur sans ferme ne reçoit pas de fichier. Le serveur garde en plus toutes les fermes dans son propre dossier modSettings. Chaque joueur ne reçoit que sa propre ferme."/>
+        <text name="ao_fp_titel" text="Parc de machines"/>
+        <text name="ao_fp_hofNr" text="Ferme %s"/>
+        <text name="ao_fp_tagZeit" text="jour %s, %s"/>
+        <text name="ao_fp_kZeitwert" text="Valeur actuelle des véhicules en propriété"/>
+        <text name="ao_fp_kKauf" text="Prix d'achat"/>
+        <text name="ao_fp_kAnzahl" text="Véhicules et outils"/>
+        <text name="ao_fp_kGeleast" text="%s en leasing"/>
+        <text name="ao_fp_kStunden" text="Heures de service"/>
+        <text name="ao_fp_kKostenJahr" text="Coûts de cette année de jeu"/>
+        <text name="ao_fp_kosten" text="Ce que coûtent les machines cette année de jeu"/>
+        <text name="ao_fp_kostenHin" text="Les %s plus chères, réparties par type de coût. À droite : le total et le coût par heure de service."/>
+        <text name="ao_fp_proStunde" text="/h"/>
+        <text name="ao_fp_sWert" text="Dépréciation"/>
+        <text name="ao_fp_sRep" text="Réparations"/>
+        <text name="ao_fp_sSprit" text="Carburant"/>
+        <text name="ao_fp_sUnterhalt" text="Entretien et frais de parc"/>
+        <text name="ao_fp_sLeasing" text="Leasing"/>
+        <text name="ao_fp_alle" text="Tous les véhicules et outils"/>
+        <text name="ao_fp_alleHin" text="Triés par catégorie. Coûts année : l'année de jeu en cours ; coûts total : depuis le début du suivi."/>
+        <text name="ao_fp_alleHinOhne" text="Triés par catégorie. Les coûts par machine apparaissent dès que le suivi des coûts des machines est activé dans les réglages."/>
+        <text name="ao_fp_spName" text="Véhicule"/>
+        <text name="ao_fp_spKat" text="Catégorie"/>
+        <text name="ao_fp_spStatus" text="Statut"/>
+        <text name="ao_fp_spAlter" text="Âge"/>
+        <text name="ao_fp_spStunden" text="Heures"/>
+        <text name="ao_fp_spKauf" text="Prix d'achat"/>
+        <text name="ao_fp_spZeit" text="Valeur actuelle"/>
+        <text name="ao_fp_spZustand" text="État"/>
+        <text name="ao_fp_spRep" text="Réparations"/>
+        <text name="ao_fp_spKostenJahr" text="Coûts année"/>
+        <text name="ao_fp_spJeStunde" text="par heure"/>
+        <text name="ao_fp_spKostenGesamt" text="Coûts total"/>
+        <text name="ao_fp_eigen" text="propriété"/>
+        <text name="ao_fp_geleast" text="leasing"/>
+        <text name="ao_fp_monate" text="%s mois"/>
+        <text name="ao_fp_summe" text="Total"/>
+        <text name="ao_fp_leer" text="Aucun véhicule ni outil sur cette ferme."/>
+        <text name="ao_fp_fuss" text="Instantané de Farm Economy, créé le %s. Les mêmes chiffres se trouvent dans le fichier XML voisin, pour d'autres programmes."/>
+        <text name="ao_buch_kredit" text="Prêt"/>
+        <text name="ao_help_buchTitle" text="Le livre de caisse comme fichier"/>
+        <text name="ao_help_buch" text="En plus des sommes mensuelles, le mod note chaque mouvement d'argent séparément. Une ligne contient le mois de jeu, le jour, l'heure, l'exploitation, le groupe, par exemple recette de récolte, consommables ou achat de véhicule, puis la catégorie du jeu, le montant et le solde qui en résulte. Ventes, achats, investissements, salaires et taxes apparaissent opération par opération. Pour le carburant, les semences, l'engrais, les frais courants des véhicules et des bâtiments et les revenus horaires des bâtiments, c'est différent : le jeu les comptabilise en continu. Ligne par ligne, cela ferait des milliers de lignes par heure de jeu, alors le fichier n'en garde qu'une somme par jour de jeu et par catégorie. Les montants sous le seuil que vous avez réglé y passent aussi. Quelle marchandise a été vendue, le fichier ne peut pas le dire. Le jeu ne transmet que le montant, l'exploitation et la catégorie, ni la culture ni le point de vente."/>
+        <text name="ao_help_buchFensterTitle" text="La tablette de la ferme"/>
+        <text name="ao_help_buchFenster" text="Ctrl+K sort la tablette de la ferme, à pied comme en véhicule. Elle ne porte que l'essentiel du dehors : solde et crédit, le résultat du mois en cours, ce qui sera prélevé ensuite et quand le mois change, plus le nombre d'ouvriers en service et ce qu'ils ont coûté ce mois-ci. En dessous, les travaux en attente si Aperçu Exploitation tourne : champs, étables, productions, l'urgent d'abord. Pour les calculs, on touche l'une des quatre tuiles tout en bas ; le bouton en bas à gauche ramène en arrière. En multijoueur, chacun ne voit que sa ferme et le serveur fait le calcul. Les administrateurs cliquent sur le nom de la ferme, en haut, pour parcourir toutes les fermes. La touche se change dans les réglages du jeu."/>
+        <text name="ao_help_appsTitle" text="Les quatre applications"/>
+        <text name="ao_help_apps" text="L'écran d'accueil porte une rangée de tuiles en bas. Aperçu affiche le solde, le patrimoine, le résultat du mois et de l'année et les six derniers mois en barres. Dans le livre de caisse, vous choisissez mois ou années et remontez avec les flèches ou la molette jusqu'au début de l'année de jeu précédente ; à gauche, où part l'argent, à droite les dernières opérations. Parc liste chaque véhicule et outil avec heures, coûts par type et coût par heure ; un clic sur une ligne affiche le détail à droite, avec une comparaison au leasing. Charges et ouvriers regroupe impôts, intérêts, salaires des ouvriers et l'état du frein de sécurité, chacun avec sa base de calcul à côté. Le bouton en bas à gauche ramène à l'écran d'accueil."/>
+        <text name="ao_help_buchDateiTitle" text="Où se trouve le fichier"/>
+        <text name="ao_help_buchDatei" text="Trois fichiers, tous nommés FS25_FarmEconomy_Kassenbuch, se trouvent dans le dossier de la sauvegarde, à côté de farms.xml. Sur un serveur, vous les récupérez donc par FTP. Ils contiennent jusqu'à 10 000 opérations sur dix années de jeu au plus, avec le véhicule concerné ; au-delà, les plus anciennes disparaissent. Le .html est une page toute prête avec graphiques, qu'un double clic ouvre dans le navigateur. Le .csv reprend la même liste pour Excel ou LibreOffice, avec le point-virgule comme séparateur et la virgule pour les décimales. Quant au .xml, c'est là que le mod retrouve son état au chargement. L'écriture a lieu une minute après une nouvelle opération, à chaque changement de jour et à chaque sauvegarde. Pressé ? La commande console aoKassenbuch écrit tout de suite et indique les deux chemins."/>
+        <text name="ao_sec_preise" text="Économie Agricole : prix de vente"/>
+        <text name="ao_sec_bremse" text="Économie Agricole : frein de sécurité"/>
+        <text name="ao_sec_fuhrpark" text="Taxe de flotte"/>
+        <text name="ao_sec_grundsteuer" text="Impôt foncier"/>
+        <text name="ao_sec_reparatur" text="Économie de réparation"/>
+        <text name="ao_sec_helfer" text="Marché du travail des ouvriers"/>
+        <text name="ao_sec_verbrauch" text="Consommation ficelle, filet et film"/>
+        <text name="ao_opt_aus" text="Désactivé"/>
+        <text name="ao_opt_an" text="Activé"/>
+        <text name="ao_opt_monatlich" text="mensuel"/>
+        <text name="ao_opt_jaehrlich" text="annuel"/>
+        <text name="ao_opt_azubi" text="Apprenti"/>
+        <text name="ao_opt_quer" text="Reconversion"/>
+        <text name="ao_opt_ausgelernt" text="Qualifié"/>
+        <text name="ao_opt_eigen" text="Salaire personnalisé"/>
+        <text name="ao_opt_auto" text="Automatique"/>
+        <text name="ao_opt_leicht" text="Facile"/>
+        <text name="ao_opt_normal" text="Normal"/>
+        <text name="ao_opt_schwer" text="Difficile"/>
+        <text name="ao_opt_eigenePreise" text="Prix personnalisés"/>
+        <text name="ao_opt_stundenlohn" text="Salaire horaire"/>
+        <text name="ao_opt_festpreis" text="Prix fixe"/>
+        <text name="ao_ui_preiseAktiv" text="Ajuster les prix de vente"/>
+        <text name="ao_ui_preiseAktiv_t" text="Active l'ajustement des prix pour les cultures et les produits de production."/>
+        <text name="ao_ui_preisFruechte" text="Facteur prix des cultures"/>
+        <text name="ao_ui_preisFruechte_t" text="Revenu lors de la vente des récoltes. 1.00 = inchangé, 0.75 = un quart de moins. Avec l'équilibrage automatique actif, le mod ajuste lui-même cette valeur chaque année."/>
+        <text name="ao_ui_preisProdukte" text="Facteur produits de production"/>
+        <text name="ao_ui_preisProdukte_t" text="Revenu des sites de production. Produits animaux, électricité du biogaz et bois non affectés. Avec l'équilibrage automatique actif, le mod ajuste lui-même cette valeur chaque année."/>
+        <text name="ao_ui_bremseAktiv" text="Frein de sécurité"/>
+        <text name="ao_ui_bremseAktiv_t" text="Plafonne tous les prélèvements de ce mod pour qu'ils n'étouffent jamais l'exploitation."/>
+        <text name="ao_ui_bremseAnteil" text="Plafond de coûts par jour"/>
+        <text name="ao_ui_bremseAnteil_t" text="Part maximale du revenu journalier moyen que le mod peut prélever par jour."/>
+        <text name="ao_ui_bremsePolster" text="Ignorer le plafond si le solde atteint"/>
+        <text name="ao_ui_bremsePolster_t" text="Si l'exploitation a au moins ce montant en banque, les taxes sont prélevées sans plafond journalier. L'arrêt d'urgence reste actif."/>
+        <text name="ao_ui_notbremseKonto" text="Arrêt d'urgence sous le solde"/>
+        <text name="ao_ui_notbremseKonto_t" text="En dessous de ce solde, le mod ne prélève plus rien."/>
+        <text name="ao_ui_karenzMonate" text="Délai de grâce véhicules neufs (mois)"/>
+        <text name="ao_ui_karenzMonate_t" text="Nombre de mois de jeu pendant lesquels un véhicule neuf reste exonéré. Cela soulage les achats à crédit."/>
+        <text name="ao_unit_monate" text="mois"/>
+        <text name="ao_ui_fsEnabled" text="Taxe de flotte"/>
+        <text name="ao_ui_fsEnabled_t" text="Coûts récurrents par véhicule et outil possédé."/>
+        <text name="ao_ui_fsTax" text="Taux de taxe par an"/>
+        <text name="ao_ui_fsTax_t" text="Part de la valeur du véhicule prélevée comme taxe chaque année."/>
+        <text name="ao_ui_fsUpkeep" text="Entretien par an"/>
+        <text name="ao_ui_fsUpkeep_t" text="Part de la valeur du véhicule pour l'assurance, l'entretien et le remisage."/>
+        <text name="ao_ui_fsOwned" text="Véhicules possédés uniquement"/>
+        <text name="ao_ui_fsOwned_t" text="Le matériel en leasing reste exonéré."/>
+        <text name="ao_sec_sprit" text="Consommation de carburant"/>
+        <text name="ao_ui_spAktiv" text="Ajuster la consommation"/>
+        <text name="ao_ui_spAktiv_t" text="Active les réglages ci-dessous. Désactivé, seul le réglage du jeu s'applique."/>
+        <text name="ao_ui_spFaktor" text="Facteur de consommation au travail"/>
+        <text name="ao_ui_spFaktor_t" text="S'applique pendant le travail : un outil travaille une surface ou est en marche. Remplace les trois niveaux du jeu par une valeur libre. 1,0 correspond à « faible », 1,5 à « normal » et 2,5 à « élevé ». Le réglage du jeu est neutralisé."/>
+        <text name="ao_ui_spKwh" text="Litres par kWh"/>
+        <text name="ao_ui_spKwh_t" text="Calcule la consommation à partir de la puissance nominale : litres par heure à pleine charge = puissance en kW multipliée par cette valeur. 0,25 correspond à un moteur diesel moderne. À 0, la valeur du fichier du véhicule est conservée."/>
+        <text name="ao_ui_spKurve" text="Courbe de charge propre"/>
+        <text name="ao_ui_spKurve_t" text="Utilise la puissance réellement fournie au lieu de la charge lissée et tient compte du rendement : en dessous de 75 pour cent du régime nominal et au-dessus, la consommation augmente."/>
+        <text name="ao_ui_spFahrt" text="Facteur de consommation en déplacement"/>
+        <text name="ao_ui_spFahrt_t" text="S'applique aux déplacements sans travail. Sur route à vitesse maximale, le jeu fait souvent tourner le moteur à plus de 80 pour cent de charge ; une valeur inférieure à 1,0 le compense. Après le dernier travail, le facteur de travail reste actif cinq secondes pour que le demi-tour en bout de champ ne compte pas comme déplacement."/>
+        <text name="ao_ui_spKwhAus" text="désactivé (valeur du fichier)"/>
+        <text name="ao_hud_spArbeit" text="Travail"/>
+        <text name="ao_hud_spFahrt" text="Route"/>
+        <text name="ao_help_spritTitle" text="Consommation de carburant"/>
+        <text name="ao_help_sprit" text="Pour la consommation de carburant, le jeu se limite à trois niveaux, faible, normal et élevé, et lit la valeur dans le fichier du véhicule. Or celle-ci varie beaucoup d'un moddeur à l'autre. Dans les réglages Économie Agricole, la section Consommation de carburant remplace les deux. Par défaut, le module est désactivé."/>
+        <text name="ao_help_spritRegTitle" text="Les réglages"/>
+        <text name="ao_help_spritReg" text="Le Facteur de consommation au travail et le Facteur de consommation en déplacement remplacent le niveau du jeu ; 1,0 vaut faible, 1,5 normal et 2,5 élevé. Un outil qui travaille une surface ou qui est en marche, c'est du travail. Le facteur de travail tient encore cinq secondes après, sinon chaque demi-tour en bout de champ compterait comme déplacement. Litres par kWh calcule la consommation d'après la puissance du moteur : 0,25 correspond à un moteur diesel moderne. Courbe de charge propre fait intervenir le rendement, si bien qu'un travail lourd à bas régime coûte davantage. Lorsque Litres par kWh est désactivé, c'est la consommation du fichier du véhicule qui s'applique. Pour commencer, essayez travail 1,0 et déplacement 0,8. Sur la route, le jeu calcule avec une charge moteur trop élevée, ce que le facteur de déplacement plus bas compense."/>
+        <text name="ao_ui_spAnzeige" text="Afficher la consommation dans le compteur"/>
+        <text name="ao_ui_spAnzeige_t" text="Affiche dans le compteur, sous la vitesse, la consommation actuelle de diesel en litres par heure et indique si l'on travaille ou si l'on roule. N'apparaît que lorsque la consommation est ajustée."/>
+        <text name="ao_help_spritAnzTitle" text="Affichage dans le compteur"/>
+        <text name="ao_help_spritAnz" text="Le compteur affiche sous la vitesse la consommation actuelle en litres par heure, avec la mention travail ou route. C'est ce qui sort réellement du réservoir. Cet affichage n'apparaît que si Ajuster la consommation est activé, et vous pouvez le désactiver dans les réglages. En multijoueur, c'est le réglage du serveur qui vaut pour tous les joueurs. Côté console, aoSprit donne les valeurs du véhicule actuel et aoSpritMessen mesure la consommation au réservoir ; lancez cette commande deux fois."/>
+        <text name="ao_finance_zins" text="Intérêts créditeurs"/>
+        <text name="ao_sec_zins" text="Intérêts sur l'épargne"/>
+        <text name="ao_ui_zinsAktiv" text="Verser des intérêts"/>
+        <text name="ao_ui_zinsAktiv_t" text="Activé : chaque mois de jeu, des intérêts sont versés sur le solde moins le prêt."/>
+        <text name="ao_ui_zinsSatz" text="Taux annuel"/>
+        <text name="ao_ui_zinsSatz_t" text="S'applique en entier jusqu'à la limite 1 et à moitié jusqu'à la limite 2. Un douzième est versé chaque mois."/>
+        <text name="ao_ui_zinsGrenze1" text="Taux plein jusqu'à"/>
+        <text name="ao_ui_zinsGrenze1_t" text="Jusqu'à ce solde, le taux plein s'applique."/>
+        <text name="ao_ui_zinsGrenze2" text="Demi-taux jusqu'à"/>
+        <text name="ao_ui_zinsGrenze2_t" text="Entre la limite 1 et ce montant, le demi-taux s'applique ; au-delà, aucun intérêt."/>
+        <text name="ao_sec_produktion" text="Vitesse de production"/>
+        <text name="ao_ui_prodAktiv" text="Ajuster la vitesse de production"/>
+        <text name="ao_ui_prodAktiv_t" text="Activé : les productions tournent avec les facteurs ci-dessous. Désactivé : valeurs du jeu."/>
+        <text name="ao_ui_prodFaktor" text="Facteur pour toutes les productions"/>
+        <text name="ao_ui_prodFaktor_t" text="x2,00 signifie deux fois plus de cycles : deux fois plus d'intrants et de produits par heure."/>
+        <text name="ao_ui_prodKosten" text="Frais de fonctionnement"/>
+        <text name="ao_ui_prodKosten_t" text="Ce que coûte une production accélérée par heure. Plein : le coût par unité ne bouge pas. Racine : à x4, les frais doublent seulement, chaque unité revient donc moins cher. Inchangés : frais horaires du jeu de base."/>
+        <text name="ao_opt_kostenGleich" text="inchangés"/>
+        <text name="ao_opt_kostenWurzel" text="racine du facteur"/>
+        <text name="ao_opt_kostenVoll" text="plein"/>
+        <text name="ao_ui_prodEinzel_t" text="Facteur propre à ce bâtiment. comme tous = facteur ci-dessus."/>
+        <text name="ao_opt_wieAlle" text="comme tous"/>
+        <text name="ao_help_zinsTitle" text="Intérêts sur l'épargne"/>
+        <text name="ao_help_zins" text="Les intérêts sont désactivés par défaut. Activez Verser des intérêts et chaque ferme touche, une fois par mois de jeu, des intérêts sur son argent. Le calcul se fait sur le solde moins le prêt : l'argent emprunté ne vous rapporte donc rien. Le montant apparaît dans les finances sous Autres et s'affiche un instant comme Intérêts créditeurs."/>
+        <text name="ao_help_zinsStaffelTitle" text="Mode de calcul"/>
+        <text name="ao_help_zinsStaffel" text="Le taux plein, 2 pour cent par an par défaut, vaut jusqu'à la limite 1, appelée Taux plein jusqu'à dans le menu (500 000 par défaut). Entre la limite 1 et la limite 2, Demi-taux jusqu'à, fixée à 2 millions par défaut, on passe à la moitié ; au-delà, plus rien. Chaque mois, un douzième est versé. Prenons 1 million sans prêt : 500 000 x 2 % plus 500 000 x 1 %, cela fait 15 000 par an, soit 1 250 par mois. Pour le frein de sécurité comme pour l'équilibrage automatique, ces intérêts ne sont pas un revenu."/>
+        <text name="ao_help_prodTitle" text="Vitesse de production"/>
+        <text name="ao_help_prod" text="Désactivée par défaut. Une fois Ajuster la vitesse de production activé, toutes les productions tournent avec le Facteur pour toutes les productions. Au facteur 2, il y a deux fois plus de cycles par heure : la production consomme le double et livre le double. Côté coûts, c'est le réglage Frais de fonctionnement qui décide. Avec plein, la valeur par défaut, les frais horaires suivent dans la même proportion, ils doublent donc au facteur 2, et le coût par produit ne bouge pas. Avec racine du facteur, ils n'augmentent que selon la racine : au facteur 4 les frais horaires doublent, au facteur 2 ils font environ 1,41 fois. Accélérer rend alors chaque unité un peu moins chère, sans plus. Avec inchangés, vous payez l'heure comme dans le jeu de base, et chaque unité devient moins chère d'autant. Plus de produits, c'est plus de recettes ; l'équilibrage automatique l'intègre à son bilan annuel."/>
+        <text name="ao_help_prodEinzelTitle" text="Productions individuelles"/>
+        <text name="ao_help_prodEinzel" text="Sous les réglages figure chaque bâtiment de production de votre ferme, avec sa propre sélection. Laissez comme tous pour reprendre le facteur commun ; toute autre valeur ne concerne que ce bâtiment. Le choix est enregistré dans la sauvegarde et, en multijoueur, seul un administrateur peut le changer. Pour voir les cycles et les coûts de vos productions, tapez la commande console aoProdDump. Évitez tout autre mod qui touche à la vitesse de production."/>
+        <text name="ao_ui_nurAdmin" text="réservé aux administrateurs"/>
+        <text name="ao_ui_fsRuhend" text="Remise pour machines inutilisées"/>
+        <text name="ao_ui_fsRuhend_t" text="Ce qui n'a pas travaillé pendant la période ne paie que la part restante. Un hangar plein coûte ainsi moins qu'un parc utilisé chaque jour."/>
+        <text name="ao_ui_fsDach" text="Remise sous abri"/>
+        <text name="ao_ui_fsDach_t" text="Les véhicules garés dans un hangar ou sous un abri paient moins. C'est l'emplacement au moment de la facturation qui compte."/>
+        <text name="ao_ui_fsRabattMin" text="Part minimale malgré les remises"/>
+        <text name="ao_ui_fsRabattMin_t" text="Les deux remises se cumulent. Cette part du taux plein reste toujours due, afin qu'un grand parc ne devienne jamais gratuit."/>
+        <text name="ao_ui_fsBilling" text="Prélèvement"/>
+        <text name="ao_ui_fsBilling_t" text="Mensuel répartit la charge, annuel arrive en un seul montant."/>
+        <text name="ao_ui_gsAktiv" text="Impôt foncier"/>
+        <text name="ao_ui_gsAktiv_t" text="Coûts récurrents sur les terres achetées. C'est le seul poste qui croît avec la surface."/>
+        <text name="ao_ui_gsSatz" text="Taux par an"/>
+        <text name="ao_ui_gsSatz_t" text="Part de la valeur des terres due chaque année."/>
+        <text name="ao_ui_roGrund" text="Facteur de base réparation"/>
+        <text name="ao_ui_roGrund_t" text="Multiplicateur sur les coûts de réparation du jeu de base."/>
+        <text name="ao_ui_roStunden" text="Supplément selon heures de service"/>
+        <text name="ao_ui_roStunden_t" text="À quel point les coûts augmentent avec l'utilisation."/>
+        <text name="ao_ui_roMax" text="Plafond"/>
+        <text name="ao_ui_roMax_t" text="Multiplicateur maximal qu'un véhicule peut atteindre."/>
+        <text name="ao_ui_roTempo" text="Vitesse d'usure"/>
+        <text name="ao_ui_roTempo_t" text="À quelle vitesse les véhicules accumulent des dommages."/>
+        <text name="ao_ui_hlAktiv" text="Marché du travail des ouvriers"/>
+        <text name="ao_ui_hlAktiv_t" text="Niveaux de salaire et disponibilité au lieu d'un salaire forfaitaire."/>
+        <text name="ao_ui_hlStufe" text="Niveau de salaire"/>
+        <text name="ao_ui_hlStufe_t" text="De meilleurs ouvriers travaillent plus sûrement mais coûtent plus cher."/>
+        <text name="ao_ui_hlNiveau" text="Niveau des salaires"/>
+        <text name="ao_ui_hlNiveau_t" text="Automatique suit la difficulté économique et écrase les montants à chaque démarrage. Prix personnalisés les laisse intacts."/>
+        <text name="ao_ui_hlModus" text="Mode de paiement"/>
+        <text name="ao_ui_hlModus_t" text="Le salaire horaire court en continu, le prix fixe est dû à la fin de la mission."/>
+        <text name="ao_ui_hlNurErfolg" text="Prix fixe seulement si la mission est terminée"/>
+        <text name="ao_ui_hlNurErfolg_t" text="Activé : si l'ouvrier est congédié, reste bloqué ou abandonne, la mission ne coûte rien."/>
+        <text name="ao_ui_hlGratis" text="Consommables gratuits pendant le travail de l'ouvrier"/>
+        <text name="ao_ui_hlGratis_t" text="Activé : le véhicule et les outils de l'ouvrier consomment carburant, semences et engrais gratuitement. Vos propres achats restent payants."/>
+        <text name="ao_ui_hlZufall" text="Disponibilité aléatoire"/>
+        <text name="ao_ui_hlZufall_t" text="Un ouvrier n'est pas disponible immédiatement à n'importe quel salaire."/>
+        <text name="ao_ui_vTwine" text="Ficelle (balles carrées)"/>
+        <text name="ao_ui_vTwine_t" text="Multiplicateur sur la consommation de ficelle des presses."/>
+        <text name="ao_ui_vNet" text="Filet (balles rondes)"/>
+        <text name="ao_ui_vNet_t" text="Multiplicateur sur la consommation de filet des presses."/>
+        <text name="ao_ui_vWrap" text="Film d'enrubannage"/>
+        <text name="ao_ui_vWrap_t" text="Multiplicateur sur la consommation de film des enrubanneuses. Effectif au prochain chargement."/>
+        <text name="ao_tabTitle" text="Économie Agricole"/>
+        <text name="ao_ui_vNurEigene" text="Machines possédées uniquement"/>
+        <text name="ao_ui_vNurEigene_t" text="Les machines de mission et en leasing gardent la consommation d'origine, sinon le matériel acheté reste dans la machine au retour."/>
+        <text name="ao_sec_automatik" text="Économie Agricole : équilibrage automatique"/>
+        <text name="ao_ui_autoAktiv" text="Équilibrage automatique"/>
+        <text name="ao_ui_autoAktiv_t" text="Ajuste les facteurs de prix de vente une fois par année de jeu jusqu'à ce que le revenu par hectare de champ soit dans la plage cible. Les facteurs réglés à la main servent de point de départ."/>
+        <text name="ao_ui_autoStufe" text="Difficulté"/>
+        <text name="ao_ui_autoStufe_t" text="Facile reste proche du jeu de base, Réaliste proche des chiffres réels. Personnalisé utilise la plage cible ci-dessous."/>
+        <text name="ao_opt_realistisch" text="Réaliste"/>
+        <text name="ao_opt_eigene" text="Personnalisé"/>
+        <text name="ao_ui_autoZielMin" text="Revenu cible à partir de"/>
+        <text name="ao_ui_autoZielMin_t" text="Limite basse du revenu par hectare de champ par année de jeu. Utilisée uniquement avec la difficulté Personnalisé."/>
+        <text name="ao_ui_autoZielMax" text="Revenu cible jusqu'à"/>
+        <text name="ao_ui_autoZielMax_t" text="Limite haute du revenu par hectare de champ par année de jeu. Utilisée uniquement avec la difficulté Personnalisé."/>
+        <text name="ao_unit_proHa" text="/ha"/>
+        <text name="ao_auto_kopfBilanz" text="Automatique : dernier bilan %s par ha, facteur x%s"/>
+        <text name="ao_auto_kopfLaeuft" text="Automatique : mesure en cours, mois %s sur 12"/>
+        <text name="ao_msg_autoAnpassung" text="Bilan annuel : %s par hectare de champ, cible %s à %s. Facteur de prix x%s devient x%s."/>
+        <text name="ao_msg_autoPasst" text="Bilan annuel : %s par hectare de champ est dans la cible %s à %s. Le facteur reste x%s."/>
+        <text name="ao_msg_autoGrenze" text="Bilan annuel : %s par hectare de champ, cible %s à %s. Le facteur est déjà à sa limite x%s."/>
+        <text name="ao_msg_autoZuWenig" text="Bilan annuel : pas assez de surface ou de ventes, les facteurs restent inchangés."/>
+        <text name="ao_msg_grundsteuer" text="Impôt foncier : %s pour %s ha"/>
+        <text name="ao_msg_bremseDeckel" text="Frein de sécurité : %s non prélevés, le budget du jour était épuisé"/>
+        <text name="ao_msg_bremseKonto" text="Frein de sécurité : %s non prélevés, le solde est au minimum"/>
+        <text name="ao_help_startTitle" text="Démarrage rapide"/>
+        <text name="ao_help_start" text="L'argent rentre trop facilement ? Économie Agricole rapproche les comptes de votre exploitation de la réalité. Véhicules, réparations et ouvriers coûtent plus cher, récoltes et produits de production rapportent moins. Après l'installation, rien à régler : chaque module part de valeurs équilibrées, et une fois par année de jeu l'équilibrage automatique adapte lui-même les prix de vente à votre exploitation."/>
+        <text name="ao_help_menuTitle" text="Où sont les réglages ?"/>
+        <text name="ao_help_menu" text="Tout se règle dans le menu ESC : Paramètres, puis l'onglet Économie Agricole dans la barre du haut. Un texte d'aide accompagne chaque ligne. Une modification prend effet tout de suite et elle est enregistrée. En multijoueur, c'est le serveur qui la transmet à tous les joueurs, et seuls les administrateurs peuvent toucher aux réglages ; les autres voient des commandes verrouillées, avec réservé aux administrateurs dans l'en-tête. Pour votre offre aux ouvriers et leurs prix indicatifs, il existe une fenêtre à part, accessible avec Alt+H. Les réglages valent pour cette partie et sont enregistrés avec elle."/>
+        <text name="ao_help_kostenTitle" text="Qu'est-ce qui change en jeu ?"/>
+        <text name="ao_help_kosten" text="Plusieurs dépenses s'ajoutent. Chaque véhicule et outil paie une taxe de flotte, et une machine très utilisée coûte plus cher à réparer. Les ouvriers sont payés selon leur niveau, il faut plus de ficelle, de filet et de film, et un impôt foncier peut s'y ajouter en option. Tout figure dans le bilan financier ; la taxe de flotte et l'impôt foncier s'affichent aussi en notification en haut à droite. Après un achat à crédit ou un mois faible, le frein de sécurité vous évite la faillite."/>
+        <text name="ao_help_preisTitle" text="Prix de vente et équilibrage automatique"/>
+        <text name="ao_help_preis" text="Les tableaux des points de vente affichent toujours le prix complet. Mais à la vente de récoltes ou de produits de production, le jeu ne verse que la part réglée : avec un facteur de 0.75, vous touchez les trois quarts du prix affiché. Lait, oeufs, laine, animaux, balles, bois, électricité du biogaz et missions ne sont pas concernés."/>
+        <text name="ao_help_autoTitle" text="Fonctionnement de l'équilibrage automatique"/>
+        <text name="ao_help_auto" text="Pendant une année de jeu, soit 12 mois, l'équilibrage automatique additionne ce que rapportent les ventes de récoltes et de produits de production, puis divise le tout par la surface de vos propres champs. Ce revenu par hectare de champ est comparé à la cible de la difficulté choisie. Trop haut ? Le facteur baisse. Trop bas, il monte. Dans la cible, on n'y touche pas. D'une année à l'autre, il ne varie que de 0.05 au maximum et reste toujours entre 0.50 et 1.00. Cultures et produits de production sont ajustés ensemble."/>
+        <text name="ao_help_stufenTitle" text="Niveaux de difficulté"/>
+        <text name="ao_help_stufen" text="La difficulté fixe un revenu cible par hectare de champ et par année de jeu, après le facteur. Réaliste vise 1 300 à 1 800, proche des chiffres réels, Difficile 1 600 à 2 100. Normal, par défaut, vise 2 000 à 2 700. Facile reste proche du jeu de base avec 2 600 à 3 600. Avec Personnalisé, ce sont les deux valeurs cibles réglées en dessous qui comptent."/>
+        <text name="ao_help_anzeigeTitle" text="Comment voir ce qui se passe ?"/>
+        <text name="ao_help_anzeige" text="Le premier bilan se fait un peu attendre : la mesure ne démarre qu'au premier changement de mois après le chargement, il arrive donc un peu plus d'une année de jeu plus tard. En attendant, l'en-tête de la section automatique de l'onglet indique le mois en cours ; ensuite, il affiche le dernier bilan et le facteur actuel. À la fin de chaque année de jeu, une notification en haut à droite donne le résultat, la cible et le nouveau facteur. L'avancement de la mesure est enregistré dans la sauvegarde."/>
+        <text name="ao_help_tippsTitle" text="Conseils"/>
+        <text name="ao_help_tipps" text="Vous préférez fixer les facteurs vous-même ? Désactivez l'équilibrage automatique, vos valeurs manuelles s'appliquent alors en permanence. Tant qu'il est actif, elles ne servent que de point de départ. Comme il avance par petits pas, comptez quelques années de jeu après un changement de difficulté avant d'atteindre la cible. Avec moins de 2 ha de champs à vous, ou sans aucune vente, le facteur ne bouge pas. Le lait et les animaux n'entrent pas dans le calcul, un élevage avec peu de terres cultivées n'est donc pas pénalisé. Dans la console, aoStatus affiche la mesure en cours et aoAutoBilanz calcule le bilan sur-le-champ, puis ajuste les facteurs."/>
+        <text name="ao_help_bremseTitle" text="Frein de sécurité, impôt foncier, consommables"/>
+        <text name="ao_help_bremse" text="La taxe de flotte et l'impôt foncier sont les prélèvements récurrents de ce mod, et ils partagent un même plafond. Par jour de jeu, ensemble, ils ne peuvent pas dépasser la part réglée de votre revenu journalier moyen (25 pour cent par défaut). Si les deux tombent le même jour et que le budget du jour ne suffit pas, chacun est réduit dans la même proportion, au prorata de son montant ; aucun n'est sacrifié simplement parce qu'il passait en second. Si le compte contient un multiple du montant dû, 20 fois par défaut, le plafond journalier ne s'applique pas, l'exploitation pouvant alors le supporter sans peine. Quand le solde descend sous l'arrêt d'urgence, fixé à 50 000 par défaut, plus rien n'est prélevé. Un véhicule neuf reste exonéré pendant le délai de grâce réglé, 3 mois de jeu par défaut. Ce que le frein retient est abandonné, rien n'est rattrapé plus tard. À chaque réduction, une notification en haut à droite indique le montant remis, et la commande console aoStatus affiche la dernière réduction pour chaque exploitation. Le frein ne s'applique ni aux intérêts de prêt, ni aux achats, ni aux réparations à l'atelier."/>
+        <text name="ao_help_gsTitle" text="Impôt foncier"/>
+        <text name="ao_help_gs" text="Il est désactivé par défaut. Une fois activé, vous payez chaque mois un douzième du taux annuel sur la valeur de vos terres, soit 2 pour cent par an par défaut. C'est le seul poste de dépenses qui suit la taille de l'exploitation, et les gros achats de terres se font donc davantage sentir."/>
+        <text name="ao_help_verbrauchTitle" text="Ficelle, filet et film"/>
+        <text name="ao_help_verbrauch" text="La consommation des presses et des enrubanneuses est multipliée par un facteur réglable : par défaut 5x pour la ficelle et le filet, 3x pour le film. Avec Machines possédées uniquement, les machines de mission et celles en leasing gardent leur consommation d'origine. Sans cela, une mission pourrait se terminer avec du matériel racheté cher qui reste dans la machine quand vous la rendez. Si vous modifiez le réglage du film, il ne prend effet qu'au prochain chargement de l'enrubanneuse."/>
+        <text name="ao_msg_autoStart" text="Économie Agricole : l'équilibrage automatique mesure désormais pendant une année de jeu le revenu par hectare de champ, puis ajuste les prix de vente. Guide dans le menu ESC sous Aide."/>
+        <text name="ao_rep_tabTitle" text="Bilan de l'exploitation"/>
+        <text name="ao_rep_secStand" text="Situation de l'exploitation"/>
+        <text name="ao_rep_secStandOhne" text="Situation de l'exploitation (comparaison dès l'année de jeu suivante)"/>
+        <text name="ao_rep_secEinnahmen" text="Revenus %s à %s"/>
+        <text name="ao_rep_secAusgaben" text="Dépenses %s à %s"/>
+        <text name="ao_rep_secErgebnis" text="Résultat %s à %s"/>
+        <text name="ao_rep_secLaden" text="Chargement des données ..."/>
+        <text name="ao_rep_colJetzt" text="Maintenant"/>
+        <text name="ao_rep_colVorEinemJahr" text="Il y a un an"/>
+        <text name="ao_rep_colJahr" text="Cette année"/>
+        <text name="ao_rep_colVorjahr" text="Année précédente"/>
+        <text name="ao_rep_colAenderung" text="Évolution"/>
+        <text name="ao_rep_vermoegen" text="Patrimoine net"/>
+        <text name="ao_rep_geld" text="Solde"/>
+        <text name="ao_rep_kredit" text="Prêt"/>
+        <text name="ao_rep_fahrzeuge" text="Véhicules et outils"/>
+        <text name="ao_rep_gebaeude" text="Bâtiments"/>
+        <text name="ao_rep_land" text="Terres"/>
+        <text name="ao_rep_landHa" text="Surface des terres"/>
+        <text name="ao_rep_feldHa" text="Surface des champs"/>
+        <text name="ao_rep_ernte" text="Ventes de récoltes"/>
+        <text name="ao_rep_produkte" text="Produits de production"/>
+        <text name="ao_rep_tiere" text="Animaux, lait, laine, oeufs"/>
+        <text name="ao_rep_ballenHolz" text="Balles et bois"/>
+        <text name="ao_rep_energie" text="Biogaz et énergie"/>
+        <text name="ao_rep_auftraege" text="Missions"/>
+        <text name="ao_rep_sonstEin" text="Autres revenus"/>
+        <text name="ao_rep_betriebsmittel" text="Semences, engrais, carburant"/>
+        <text name="ao_rep_fahrzeugKosten" text="Véhicules, réparations, taxe"/>
+        <text name="ao_rep_gebaeudeKosten" text="Bâtiments et production"/>
+        <text name="ao_rep_loehne" text="Salaires des ouvriers"/>
+        <text name="ao_rep_zinsen" text="Intérêts du prêt"/>
+        <text name="ao_rep_sonstAus" text="Autres dépenses"/>
+        <text name="ao_rep_investFahrzeuge" text="Véhicules achetés/vendus"/>
+        <text name="ao_rep_investBau" text="Bâtiments construits/vendus"/>
+        <text name="ao_rep_investLand" text="Terres achetées/vendues"/>
+        <text name="ao_rep_investTiere" text="Animaux achetés"/>
+        <text name="ao_rep_summeEin" text="Total des revenus"/>
+        <text name="ao_rep_summeAus" text="Total des dépenses"/>
+        <text name="ao_rep_ergebnis" text="Résultat d'exploitation"/>
+        <text name="ao_rep_investSumme" text="Total des investissements"/>
+        <text name="ao_rep_proHa" text="Revenu par hectare de champ"/>
+        <text name="ao_rep_neu" text="inédit"/>
+        <text name="ao_rep_monat" text="Mois %s"/>
+        <text name="ao_help_berichtTitle" text="Comparaison annuelle"/>
+        <text name="ao_help_bericht" text="Chaque mois, Économie Agricole relève les chiffres de votre exploitation. D'abord le patrimoine net, c'est-à-dire le solde moins le prêt plus la valeur des véhicules, des bâtiments et des terres, puis les différents postes et les surfaces. S'y ajoutent les revenus et dépenses par groupe, le résultat d'exploitation, les investissements et la recette par hectare de champ. Pour les consulter, il faut le mod Aperçu de l'exploitation : menu ÉCHAP, page Aperçu de l'exploitation, rubrique Finances. Cette rubrique apparaît d'elle-même dès que les deux mods sont installés. En vert ce qui va mieux que l'an dernier, en rouge ce qui va moins bien. Chaque mod tourne très bien seul. Sans l'Aperçu, Économie Agricole continue d'enregistrer, on ne voit simplement pas les chiffres. Sans Économie Agricole, l'Aperçu fonctionne aussi, il lui manque juste la rubrique Finances."/>
+        <text name="ao_help_berichtVglTitle" text="Que compare-t-on ?"/>
+        <text name="ao_help_berichtVgl" text="La rubrique compare toujours les mêmes mois des deux années, par exemple de mars à juillet cette année face à mars à juillet l'an dernier. En plein été, vous ne mettez donc pas une demi-année en face d'une année entière. Pour la situation de l'exploitation, la référence est le début du même mois de l'année précédente. Le mod n'enregistre qu'à partir de son installation ; il faut donc attendre l'année de jeu suivante pour la première comparaison. Les dépenses apparaissent en montants négatifs. Emprunter ou rembourser le prêt ne compte ni comme revenu ni comme dépense."/>
+        <text name="ao_pc_heim" text="Retour à l'accueil"/>
+        <text name="ao_pc_titel" text="Tablette de la ferme"/>
+        <text name="ao_pc_tabAufgaben" text="Ce qui attend"/>
+        <text name="ao_pc_tabRuhig" text="Rien d'urgent. Bon moment pour le reste."/>
+        <text name="ao_pc_tabMehr" text="... et %s de plus dans Aperçu Exploitation"/>
+        <text name="ao_pc_tab1" text="Aperçu"/>
+        <text name="ao_pc_tab2" text="Livre de caisse"/>
+        <text name="ao_pc_tab3" text="Parc"/>
+        <text name="ao_pc_tab4" text="Charges et ouvriers"/>
+        <text name="ao_pc_uhr" text="%s %s, année %s, %s"/>
+        <text name="ao_pc_laedt" text="Récupération des chiffres …"/>
+        <text name="ao_pc_an" text="activé"/>
+        <text name="ao_pc_aus" text="désactivé"/>
+        <text name="ao_pc_heuteNacht" text="cette nuit"/>
+        <text name="ao_pc_inTagen" text="dans %s jours"/>
+        <text name="ao_pc_monate" text="%s mois"/>
+        <text name="ao_pc_monatlich" text="mensuelle"/>
+        <text name="ao_pc_jaehrlichIn" text="annuelle, prochaine dans %s mois"/>
+        <text name="ao_pc_stKonto" text="Solde"/>
+        <text name="ao_pc_stKredit" text="Prêt : %s"/>
+        <text name="ao_pc_stNetto" text="Patrimoine"/>
+        <text name="ao_pc_stNettoSub" text="Argent, machines, bâtiments et terrains, moins le prêt"/>
+        <text name="ao_pc_stVorjahr" text="%s par rapport à l'an dernier"/>
+        <text name="ao_pc_stMonat" text="Résultat ce mois-ci"/>
+        <text name="ao_pc_stJahr" text="Résultat cette année"/>
+        <text name="ao_pc_stEinAus" text="Revenus %s, dépenses %s"/>
+        <text name="ao_pc_stInvest" text="plus %s d'investissements"/>
+        <text name="ao_pc_stVermoegen" text="Ce que vaut la ferme"/>
+        <text name="ao_pc_stGeld" text="Argent"/>
+        <text name="ao_pc_stFahrzeuge" text="Véhicules"/>
+        <text name="ao_pc_stGebaeude" text="Bâtiments"/>
+        <text name="ao_pc_stLand" text="Terrains"/>
+        <text name="ao_pc_stKreditPosten" text="Prêt"/>
+        <text name="ao_pc_stBlick" text="En un coup d'œil"/>
+        <text name="ao_pc_stFelder" text="Surface"/>
+        <text name="ao_pc_stFelderWert" text="%s ha de champs, %s ha de terrain"/>
+        <text name="ao_pc_stMaschinen" text="Véhicules et outils"/>
+        <text name="ao_pc_stMaschinenWert" text="%s, dont %s en leasing"/>
+        <text name="ao_pc_stMkJahr" text="Coûts machines cette année"/>
+        <text name="ao_pc_stTeuer" text="La plus chère par heure"/>
+        <text name="ao_pc_stTeuerWert" text="%s, %s/h"/>
+        <text name="ao_pc_stAbgaben" text="Charges le mois prochain"/>
+        <text name="ao_pc_stWechsel" text="Prochain changement de mois"/>
+        <text name="ao_pc_stHelfer" text="Ouvriers au travail"/>
+        <text name="ao_pc_stLohn" text="Salaires des ouvriers cette année"/>
+        <text name="ao_pc_stVerlauf" text="Les six derniers mois"/>
+        <text name="ao_pc_abTitel" text="Charges et intérêts"/>
+        <text name="ao_pc_abPosten" text="Poste"/>
+        <text name="ao_pc_abNaechste" text="Prochaine facture"/>
+        <text name="ao_pc_abJahr" text="Cette année"/>
+        <text name="ao_pc_abVorjahr" text="Année dernière"/>
+        <text name="ao_pc_abFs" text="Taxe de flotte"/>
+        <text name="ao_pc_abGs" text="Impôt foncier"/>
+        <text name="ao_pc_abKredit" text="Intérêts du prêt"/>
+        <text name="ao_pc_abLohn" text="Salaires des ouvriers"/>
+        <text name="ao_pc_abZins" text="Intérêts créditeurs (crédit)"/>
+        <text name="ao_pc_abSumme" text="Total des coûts"/>
+        <text name="ao_pc_abStrich" text="Bilan après intérêts"/>
+        <text name="ao_pc_abGrundlagen" text="Sur quoi repose le calcul"/>
+        <text name="ao_pc_abFsInfo" text="Parc"/>
+        <text name="ao_pc_abFsInfoWert" text="%s taxés, %s à l'arrêt, %s à l'abri"/>
+        <text name="ao_pc_abFsAbrechnung" text="Facturation de la taxe de flotte"/>
+        <text name="ao_pc_abKarenz" text="Véhicules neufs exonérés"/>
+        <text name="ao_pc_abGsInfo" text="Impôt foncier"/>
+        <text name="ao_pc_abGsInfoWert" text="valeur %s, %s ha, %s par an"/>
+        <text name="ao_pc_abZiInfo" text="Intérêts créditeurs"/>
+        <text name="ao_pc_abZiInfoWert" text="sur %s, %s par an"/>
+        <text name="ao_pc_abZiLetzte" text="Dernier crédit d'intérêts"/>
+        <text name="ao_pc_abKreditStand" text="Prêt restant"/>
+        <text name="ao_pc_abFuss" text="La prochaine facture est une estimation à partir de la situation actuelle. Le frein peut encore la réduire."/>
+        <text name="ao_pc_abHelfer" text="Ouvriers"/>
+        <text name="ao_pc_hlModul" text="Salaire des ouvriers"/>
+        <text name="ao_pc_hlModus" text="Paiement"/>
+        <text name="ao_pc_hlStunde" text="Salaire horaire"/>
+        <text name="ao_pc_hlFest" text="Prix fixe par mission"/>
+        <text name="ao_pc_hlStufe" text="Salaire"/>
+        <text name="ao_pc_hlStufeWert" text="%s, facteur %s"/>
+        <text name="ao_pc_hlFestWert" text="selon la tâche, voir la fenêtre des ouvriers"/>
+        <text name="ao_pc_hlZufall" text="Disponibilité"/>
+        <text name="ao_pc_hlZufallAn" text="pas toujours quelqu'un de libre"/>
+        <text name="ao_pc_hlZufallAus" text="toujours quelqu'un"/>
+        <text name="ao_pc_hlGratis" text="Carburant et intrants des ouvriers"/>
+        <text name="ao_pc_hlGratisAn" text="gratuits"/>
+        <text name="ao_pc_hlGratisAus" text="payés par la ferme"/>
+        <text name="ao_pc_hlEinsatz" text="Au travail"/>
+        <text name="ao_pc_hlMonat" text="Salaires ce mois-ci"/>
+        <text name="ao_pc_abBremse" text="Frein de sécurité"/>
+        <text name="ao_pc_brModul" text="Frein"/>
+        <text name="ao_pc_brDeckel" text="Plafond par jour"/>
+        <text name="ao_pc_brDeckelWert" text="%s des revenus"/>
+        <text name="ao_pc_brSchnitt" text="Revenus moyens par jour"/>
+        <text name="ao_pc_brBudget" text="Budget journalier des charges"/>
+        <text name="ao_pc_brKeinBudget" text="pas encore de revenus, pas de plafond"/>
+        <text name="ao_pc_brHeute" text="Prélevé aujourd'hui"/>
+        <text name="ao_pc_brMindest" text="Solde minimum"/>
+        <text name="ao_pc_brSpielraum" text="Marge au-dessus du solde minimum"/>
+        <text name="ao_pc_brKappung" text="Dernière réduction"/>
+        <text name="ao_pc_brKeine" text="aucune"/>
+        <text name="ao_pc_brKappungWert" text="il y a %s jours %s au lieu de %s, %s"/>
+        <text name="ao_pc_brGrundDeckel" text="plafond"/>
+        <text name="ao_pc_brGrundKonto" text="solde minimum"/>
+        <text name="ao_pc_brBalken" text="%s du budget journalier de %s utilisés aujourd'hui"/>
+        <text name="ao_pc_foFehlt" text="Aperçu Exploitation n'est pas chargé."/>
+        <text name="ao_mk_zeitraum" text="Période"/>
+        <text name="ao_mk_jahr" text="Cette année de jeu"/>
+        <text name="ao_mk_vorjahr" text="Année de jeu précédente"/>
+        <text name="ao_mk_gesamt" text="Total"/>
+        <text name="ao_mk_sortieren" text="Trier par"/>
+        <text name="ao_mk_sortEh" text="Coût par heure"/>
+        <text name="ao_mk_sortSumme" text="Coût total"/>
+        <text name="ao_mk_sortStd" text="Heures de service"/>
+        <text name="ao_mk_sortAusl" text="Les moins utilisés d'abord"/>
+        <text name="ao_mk_sortName" text="Nom"/>
+        <text name="ao_mk_zeigen" text="Afficher"/>
+        <text name="ao_mk_zeigAlle" text="Tout"/>
+        <text name="ao_mk_zeigMotor" text="Véhicules à moteur seulement"/>
+        <text name="ao_mk_zeigGeraete" text="Outils seulement"/>
+        <text name="ao_mk_zeigLeasing" text="En leasing seulement"/>
+        <text name="ao_mk_zeigKaum" text="Peu utilisés"/>
+        <text name="ao_mk_seite" text="Page"/>
+        <text name="ao_mk_seiteVon" text="%s sur %s"/>
+        <text name="ao_mk_hName" text="Véhicule ou outil"/>
+        <text name="ao_mk_hStd" text="H"/>
+        <text name="ao_mk_hKosten" text="Coûts par type"/>
+        <text name="ao_mk_hSumme" text="Total"/>
+        <text name="ao_mk_hEh" text="par h"/>
+        <text name="ao_mk_hZustand" text="État"/>
+        <text name="ao_mk_lWert" text="Dépréciation"/>
+        <text name="ao_mk_lRep" text="Réparations"/>
+        <text name="ao_mk_lSprit" text="Coût du carburant"/>
+        <text name="ao_mk_lFuhrpark" text="Frais de flotte"/>
+        <text name="ao_mk_kKosten" text="Coûts"/>
+        <text name="ao_mk_kKostenSub" text="pour %s véhicules et outils"/>
+        <text name="ao_mk_kStunden" text="Heures de service"/>
+        <text name="ao_mk_kStundenSub" text="véhicules à moteur seulement"/>
+        <text name="ao_mk_kEh" text="Coût par heure"/>
+        <text name="ao_mk_kEhSub" text="moyenne des véhicules à moteur"/>
+        <text name="ao_mk_kSprit" text="Carburant"/>
+        <text name="ao_mk_kSpritSub" text="pour %s"/>
+        <text name="ao_mk_kFlaeche" text="Surface travaillée"/>
+        <text name="ao_mk_kFlaecheSub" text="%s par hectare"/>
+        <text name="ao_mk_eigentum" text="En propriété"/>
+        <text name="ao_mk_geleast" text="En leasing"/>
+        <text name="ao_mk_nameGeleast" text="%s (leasing)"/>
+        <text name="ao_mk_dStatus" text="%s, valeur actuelle %s"/>
+        <text name="ao_mk_dLeasingBesser" text="En leasing, cela n'aurait coûté que %s au lieu de %s. Le leasing serait moins cher ici."/>
+        <text name="ao_mk_dLeasingVgl" text="En leasing : %s, en propriété : %s (hors carburant)."/>
+        <text name="ao_mk_dAltbestand" text="Heures et dépréciation depuis l'achat, réparations et carburant seulement depuis le début du suivi."/>
+        <text name="ao_mk_dStunden" text="Heures de service"/>
+        <text name="ao_mk_dStundenWert" text="%s h sur %s jours"/>
+        <text name="ao_mk_dAuslastung" text="Utilisation"/>
+        <text name="ao_mk_dAuslastungWert" text="%s h par mois"/>
+        <text name="ao_mk_dZustand" text="État"/>
+        <text name="ao_mk_dKraftstoff" text="Carburant"/>
+        <text name="ao_mk_dFlaeche" text="Surface"/>
+        <text name="ao_mk_dLeasing" text="Leasing"/>
+        <text name="ao_mk_dSumme" text="Total des coûts"/>
+        <text name="ao_mk_dJe" text="Par heure et hectare"/>
+        <text name="ao_mk_dJeWert" text="%s/h, %s/ha"/>
+        <text name="ao_mk_hinweis" text="Cliquez sur une ligne pour le détail. Le comptage commence au chargement du mod ; sous Total, heures et dépréciation comptent depuis l'achat."/>
+        <text name="ao_mk_aus" text="Les coûts machines sont désactivés dans les réglages."/>
+        <text name="ao_mk_keineDaten" text="Pas encore de chiffres pour cette période et cette sélection."/>
+        <text name="ao_pc_morgenNacht" text="demain soir"/>
+        <text name="fs_perYear" text="%s par an"/>
+        <text name="fs_perMonth" text="%s par mois"/>
+        <text name="ao_buch_spFahrzeug" text="Véhicule"/>
+        <text name="ao_pc_hofKeiner" text="Choisir une ferme"/>
+        <text name="ao_pc_hofWahl" text="%s (cliquer : ferme suivante)"/>
+        <text name="ao_mk_dEinsatz" text="Salaires / intrants"/>
+        <text name="ao_mk_dEinsatzWert" text="%s / %s"/>
+    </texts>
+</l10n>

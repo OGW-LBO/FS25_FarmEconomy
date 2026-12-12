@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<GUI name="FarmEconomyTablet" onOpen="onOpen" onClose="onClose">
+    <GuiElement profile="newLayer" />
+    <Bitmap profile="farmTabletNoBackground" id="dialogBg" />
+
+    <GuiElement profile="farmTabletFrame" id="dialogElement" size="1600px 900px">
+        <Bitmap profile="farmTabletImage" id="screenImage" position="0px 0px" size="1600px 900px" />
+        <Text profile="farmTabletText" id="titleText" position="95px -64px" size="245px 34px" textSize="19px" textBold="true" text="$l10n_ao_pc_titel" />
+        <Text profile="farmTabletText" id="farmText" position="350px -66px" size="640px 30px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+        <Button profile="farmTabletRow" id="farmButton" position="350px -66px" size="620px 30px" onClick="onClickFarm" />
+        <Text profile="farmTabletText" id="clockText" position="980px -66px" size="420px 30px" textSize="15px" textAlignment="right" textColor="0.88 0.92 0.96 1" />
+        <Bitmap profile="farmTabletArea" id="signalBar1" position="1424px -84px" size="5px 6px" imageColor="1 1 1 0.18" />
+        <Bitmap profile="farmTabletArea" id="signalBar2" position="1432px -80px" size="5px 10px" imageColor="1 1 1 0.18" />
+        <Bitmap profile="farmTabletArea" id="signalBar3" position="1440px -76px" size="5px 14px" imageColor="1 1 1 0.18" />
+        <Bitmap profile="farmTabletArea" id="signalBar4" position="1448px -72px" size="5px 18px" imageColor="1 1 1 0.18" />
+        <Text profile="farmTabletText" id="batteryText" position="1462px -71px" size="44px 20px" textSize="13px" textAlignment="right" textColor="0.62 0.62 0.62 1" />
+        <Bitmap profile="farmTabletArea" id="batteryFrame" position="1512px -74px" size="30px 15px" imageColor="1 1 1 0.45" />
+        <Bitmap profile="farmTabletArea" id="batteryInside" position="1513px -75px" size="28px 13px" imageColor="0.039 0.071 0.110 1" />
+        <Bitmap profile="farmTabletArea" id="batteryBar" position="1514px -76px" size="26px 11px" imageColor="0.45 0.8 0.3 1" />
+        <Bitmap profile="farmTabletArea" id="batteryPole" position="1542px -78px" size="3px 7px" imageColor="1 1 1 0.45" />
+
+        <GuiElement profile="farmTabletPage" id="page0" position="40px -112px" size="1490px 650px">
+            <Bitmap profile="farmTabletArea" id="homeTile1" position="15px -12px" size="360px 92px" imageColor="1 1 1 0.045" />
+            <Text profile="farmTabletText" id="homeLabel1" position="31px -20px" size="328px 20px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="homeValue1" position="31px -42px" size="328px 34px" textSize="25px" textBold="true" />
+            <Text profile="farmTabletText" id="homeSub1" position="31px -78px" size="328px 20px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+            <Bitmap profile="farmTabletArea" id="homeTile2" position="391px -12px" size="360px 92px" imageColor="1 1 1 0.045" />
+            <Text profile="farmTabletText" id="homeLabel2" position="407px -20px" size="328px 20px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="homeValue2" position="407px -42px" size="328px 34px" textSize="25px" textBold="true" />
+            <Text profile="farmTabletText" id="homeSub2" position="407px -78px" size="328px 20px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+            <Bitmap profile="farmTabletArea" id="homeTile3" position="767px -12px" size="360px 92px" imageColor="1 1 1 0.045" />
+            <Text profile="farmTabletText" id="homeLabel3" position="783px -20px" size="328px 20px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="homeValue3" position="783px -42px" size="328px 34px" textSize="25px" textBold="true" />
+            <Text profile="farmTabletText" id="homeSub3" position="783px -78px" size="328px 20px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+            <Bitmap profile="farmTabletArea" id="homeTile4" position="1143px -12px" size="360px 92px" imageColor="1 1 1 0.045" />
+            <Text profile="farmTabletText" id="homeLabel4" position="1159px -20px" size="328px 20px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="homeValue4" position="1159px -42px" size="328px 34px" textSize="25px" textBold="true" />
+            <Text profile="farmTabletText" id="homeSub4" position="1159px -78px" size="328px 20px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskTitle" position="15px -120px" size="800px 26px" textSize="17px" textBold="true" />
+            <Bitmap profile="farmTabletArea" position="15px -150px" size="1490px 1px" imageColor="1 1 1 0.10" />
+            <Bitmap profile="farmTabletArea" id="taskMark1" position="17px -168px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText1" position="42px -158px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail1" position="820px -160px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue1" position="1140px -158px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Bitmap profile="farmTabletArea" id="taskMark2" position="17px -202px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText2" position="42px -192px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail2" position="820px -194px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue2" position="1140px -192px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Bitmap profile="farmTabletArea" id="taskMark3" position="17px -236px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText3" position="42px -226px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail3" position="820px -228px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue3" position="1140px -226px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Bitmap profile="farmTabletArea" id="taskMark4" position="17px -270px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText4" position="42px -260px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail4" position="820px -262px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue4" position="1140px -260px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Bitmap profile="farmTabletArea" id="taskMark5" position="17px -304px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText5" position="42px -294px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail5" position="820px -296px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue5" position="1140px -294px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Bitmap profile="farmTabletArea" id="taskMark6" position="17px -338px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText6" position="42px -328px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail6" position="820px -330px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue6" position="1140px -328px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Bitmap profile="farmTabletArea" id="taskMark7" position="17px -372px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText7" position="42px -362px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail7" position="820px -364px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue7" position="1140px -362px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Bitmap profile="farmTabletArea" id="taskMark8" position="17px -406px" size="8px 8px" />
+            <Text profile="farmTabletText" id="taskText8" position="42px -396px" size="760px 28px" textSize="16px" />
+            <Text profile="farmTabletText" id="taskDetail8" position="820px -398px" size="300px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskValue8" position="1140px -396px" size="365px 28px" textSize="16px" textAlignment="right" />
+            <Text profile="farmTabletText" id="taskEmpty" position="15px -162px" size="1490px 28px" textSize="16px" textColor="0.62 0.62 0.62 1" />
+            <Text profile="farmTabletText" id="taskFooter" position="15px -428px" size="1000px 22px" textSize="13px" textColor="0.58 0.58 0.58 1" />
+            <Bitmap profile="farmTabletArea" position="15px -452px" size="1490px 1px" imageColor="1 1 1 0.08" />
+            <Bitmap profile="farmTabletArea" id="appTile1" position="15px -462px" size="360px 170px" imageColor="1 1 1 0.075" />
+            <Bitmap profile="farmTabletArea" id="appEdge1" position="15px -462px" size="360px 2px" imageColor="1 1 1 0.20" />
+            <Bitmap profile="farmTabletArea" id="appIcon1" position="159px -484px" size="72px 72px" imageColor="0.78 0.84 0.90 1" />
+            <Button profile="farmTabletTile" id="appButton1" position="15px -462px" size="360px 152px" text="$l10n_ao_pc_tab1" onClick="onClickApp" />
+            <Bitmap profile="farmTabletArea" id="appTile2" position="391px -462px" size="360px 170px" imageColor="1 1 1 0.075" />
+            <Bitmap profile="farmTabletArea" id="appEdge2" position="391px -462px" size="360px 2px" imageColor="1 1 1 0.20" />
+            <Bitmap profile="farmTabletArea" id="appIcon2" position="535px -484px" size="72px 72px" imageColor="0.78 0.84 0.90 1" />
+            <Button profile="farmTabletTile" id="appButton2" position="391px -462px" size="360px 152px" text="$l10n_ao_pc_tab2" onClick="onClickApp" />
+            <Bitmap profile="farmTabletArea" id="appTile3" position="767px -462px" size="360px 170px" imageColor="1 1 1 0.075" />
+            <Bitmap profile="farmTabletArea" id="appEdge3" position="767px -462px" size="360px 2px" imageColor="1 1 1 0.20" />
+            <Bitmap profile="farmTabletArea" id="appIcon3" position="911px -484px" size="72px 72px" imageColor="0.78 0.84 0.90 1" />
+            <Button profile="farmTabletTile" id="appButton3" position="767px -462px" size="360px 152px" text="$l10n_ao_pc_tab3" onClick="onClickApp" />
+            <Bitmap profile="farmTabletArea" id="appTile4" position="1143px -462px" size="360px 170px" imageColor="1 1 1 0.075" />
+            <Bitmap profile="farmTabletArea" id="appEdge4" position="1143px -462px" size="360px 2px" imageColor="1 1 1 0.20" />
+            <Bitmap profile="farmTabletArea" id="appIcon4" position="1287px -484px" size="72px 72px" imageColor="0.78 0.84 0.90 1" />
+            <Button profile="farmTabletTile" id="appButton4" position="1143px -462px" size="360px 152px" text="$l10n_ao_pc_tab4" onClick="onClickApp" />
+        </GuiElement>
+
+        <GuiElement profile="farmTabletPage" id="page1" position="40px -112px" size="1490px 650px">
+                    <Bitmap profile="farmTabletArea" id="area1" position="15px -12px" size="359px 86px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="overviewLabel1" position="31px -20px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="overviewValue1" position="31px -42px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Text profile="farmTabletText" id="overviewSub1" position="31px -76px" size="327px 18px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area2" position="389px -12px" size="359px 86px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="overviewLabel2" position="405px -20px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="overviewValue2" position="405px -42px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Text profile="farmTabletText" id="overviewSub2" position="405px -76px" size="327px 18px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area3" position="764px -12px" size="359px 86px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="overviewLabel3" position="780px -20px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="overviewValue3" position="780px -42px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Text profile="farmTabletText" id="overviewSub3" position="780px -76px" size="327px 18px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area4" position="1138px -12px" size="359px 86px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="overviewLabel4" position="1154px -20px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="overviewValue4" position="1154px -42px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Text profile="farmTabletText" id="overviewSub4" position="1154px -76px" size="327px 18px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area5" position="15px -114px" size="735px 286px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="31px -122px" size="704px 24px" textSize="17px" textBold="true" text="$l10n_ao_pc_stVermoegen" />
+                    <Text profile="farmTabletText" id="assetLabel1" position="31px -162px" size="197px 30px" textSize="15px" />
+                    <Bitmap profile="farmTabletArea" id="area6" position="238px -169px" size="325px 16px" imageColor="1 1 1 0.06" />
+                    <Bitmap profile="farmTabletArea" id="assetBar1" position="238px -169px" size="325px 16px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="assetValue1" position="573px -162px" size="163px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="assetLabel2" position="31px -206px" size="197px 30px" textSize="15px" />
+                    <Bitmap profile="farmTabletArea" id="area7" position="238px -213px" size="325px 16px" imageColor="1 1 1 0.06" />
+                    <Bitmap profile="farmTabletArea" id="assetBar2" position="238px -213px" size="325px 16px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="assetValue2" position="573px -206px" size="163px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="assetLabel3" position="31px -250px" size="197px 30px" textSize="15px" />
+                    <Bitmap profile="farmTabletArea" id="area8" position="238px -257px" size="325px 16px" imageColor="1 1 1 0.06" />
+                    <Bitmap profile="farmTabletArea" id="assetBar3" position="238px -257px" size="325px 16px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="assetValue3" position="573px -250px" size="163px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="assetLabel4" position="31px -294px" size="197px 30px" textSize="15px" />
+                    <Bitmap profile="farmTabletArea" id="area9" position="238px -301px" size="325px 16px" imageColor="1 1 1 0.06" />
+                    <Bitmap profile="farmTabletArea" id="assetBar4" position="238px -301px" size="325px 16px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="assetValue4" position="573px -294px" size="163px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="assetLabel5" position="31px -338px" size="197px 30px" textSize="15px" />
+                    <Bitmap profile="farmTabletArea" id="area10" position="238px -345px" size="325px 16px" imageColor="1 1 1 0.06" />
+                    <Bitmap profile="farmTabletArea" id="assetBar5" position="238px -345px" size="325px 16px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="assetValue5" position="573px -338px" size="163px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area11" position="766px -114px" size="739px 286px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="782px -122px" size="708px 24px" textSize="17px" textBold="true" text="$l10n_ao_pc_stBlick" />
+                    <Text profile="farmTabletText" id="factLabel1" position="782px -158px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue1" position="1160px -158px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="factLabel2" position="782px -188px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue2" position="1160px -188px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="factLabel3" position="782px -218px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue3" position="1160px -218px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="factLabel4" position="782px -248px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue4" position="1160px -248px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="factLabel5" position="782px -278px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue5" position="1160px -278px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="factLabel6" position="782px -308px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue6" position="1160px -308px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="factLabel7" position="782px -338px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue7" position="1160px -338px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="factLabel8" position="782px -368px" size="374px 26px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="factValue8" position="1160px -368px" size="330px 26px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area12" position="15px -416px" size="1490px 208px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="31px -424px" size="1458px 24px" textSize="17px" textBold="true" text="$l10n_ao_pc_stVerlauf" />
+                    <Bitmap profile="farmTabletArea" id="area13" position="1134px -430px" size="14px 14px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" position="1154px -425px" size="148px 24px" textSize="13px" textColor="0.62 0.62 0.62 1" text="$l10n_ao_buch_ein" />
+                    <Bitmap profile="farmTabletArea" id="area14" position="1312px -430px" size="14px 14px" imageColor="0.922 0.408 0.204 1" />
+                    <Text profile="farmTabletText" position="1332px -425px" size="158px 24px" textSize="13px" textColor="0.62 0.62 0.62 1" text="$l10n_ao_buch_aus" />
+                    <Bitmap profile="farmTabletArea" id="area15" position="31px -592px" size="1458px 1px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="incomeBar1" position="104px -462px" size="49px 130px" imageColor="0.165 0.471 0.839 1" />
+                    <Bitmap profile="farmTabletArea" id="expenseBar1" position="159px -462px" size="49px 130px" imageColor="0.922 0.408 0.204 1" />
+                    <Text profile="farmTabletText" id="monthLabel1" position="41px -596px" size="231px 24px" textSize="14px" textAlignment="center" />
+                    <Bitmap profile="farmTabletArea" id="incomeBar2" position="348px -462px" size="49px 130px" imageColor="0.165 0.471 0.839 1" />
+                    <Bitmap profile="farmTabletArea" id="expenseBar2" position="403px -462px" size="49px 130px" imageColor="0.922 0.408 0.204 1" />
+                    <Text profile="farmTabletText" id="monthLabel2" position="285px -596px" size="231px 24px" textSize="14px" textAlignment="center" />
+                    <Bitmap profile="farmTabletArea" id="incomeBar3" position="592px -462px" size="49px 130px" imageColor="0.165 0.471 0.839 1" />
+                    <Bitmap profile="farmTabletArea" id="expenseBar3" position="648px -462px" size="49px 130px" imageColor="0.922 0.408 0.204 1" />
+                    <Text profile="farmTabletText" id="monthLabel3" position="529px -596px" size="231px 24px" textSize="14px" textAlignment="center" />
+                    <Bitmap profile="farmTabletArea" id="incomeBar4" position="837px -462px" size="49px 130px" imageColor="0.165 0.471 0.839 1" />
+                    <Bitmap profile="farmTabletArea" id="expenseBar4" position="892px -462px" size="49px 130px" imageColor="0.922 0.408 0.204 1" />
+                    <Text profile="farmTabletText" id="monthLabel4" position="774px -596px" size="231px 24px" textSize="14px" textAlignment="center" />
+                    <Bitmap profile="farmTabletArea" id="incomeBar5" position="1081px -462px" size="49px 130px" imageColor="0.165 0.471 0.839 1" />
+                    <Bitmap profile="farmTabletArea" id="expenseBar5" position="1136px -462px" size="49px 130px" imageColor="0.922 0.408 0.204 1" />
+                    <Text profile="farmTabletText" id="monthLabel5" position="1018px -596px" size="231px 24px" textSize="14px" textAlignment="center" />
+                    <Bitmap profile="farmTabletArea" id="incomeBar6" position="1326px -462px" size="49px 130px" imageColor="0.165 0.471 0.839 1" />
+                    <Bitmap profile="farmTabletArea" id="expenseBar6" position="1381px -462px" size="49px 130px" imageColor="0.922 0.408 0.204 1" />
+                    <Text profile="farmTabletText" id="monthLabel6" position="1263px -596px" size="231px 24px" textSize="14px" textAlignment="center" />
+                    </GuiElement>
+
+        <GuiElement profile="farmTabletPage" id="page2" position="40px -112px" size="1490px 650px" visible="false">
+                    <GuiElement profile="farmTabletOptionRow" position="15px -12px">
+                        <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickBookView" id="bookViewOption" />
+                        <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_ao_buch_ansicht" />
+                    </GuiElement>
+                    <GuiElement profile="farmTabletOptionRow" position="661px -12px">
+                        <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickBookPeriod" id="bookPeriodOption" />
+                        <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_ao_buch_zeitraum" />
+                    </GuiElement>
+                    <Bitmap profile="farmTabletArea" id="area16" position="15px -58px" size="359px 76px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="bookLabel1" position="31px -66px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="bookValue1" position="31px -90px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Bitmap profile="farmTabletArea" id="area17" position="389px -58px" size="359px 76px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="bookLabel2" position="405px -66px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="bookValue2" position="405px -90px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Bitmap profile="farmTabletArea" id="area18" position="764px -58px" size="359px 76px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="bookLabel3" position="780px -66px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="bookValue3" position="780px -90px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Bitmap profile="farmTabletArea" id="area19" position="1138px -58px" size="359px 76px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="bookLabel4" position="1154px -66px" size="327px 20px" textSize="15px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="bookValue4" position="1154px -90px" size="327px 32px" textSize="26px" textBold="true" />
+                    <Bitmap profile="farmTabletArea" id="area20" position="15px -148px" size="735px 428px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="31px -156px" size="704px 24px" textSize="17px" textBold="true" text="$l10n_ao_buch_weg" />
+                    <Text profile="farmTabletText" id="rankLabel1" position="31px -192px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar1" position="279px -198px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue1" position="583px -192px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rankLabel2" position="31px -238px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar2" position="279px -244px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue2" position="583px -238px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rankLabel3" position="31px -284px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar3" position="279px -290px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue3" position="583px -284px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rankLabel4" position="31px -330px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar4" position="279px -336px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue4" position="583px -330px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rankLabel5" position="31px -376px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar5" position="279px -382px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue5" position="583px -376px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rankLabel6" position="31px -422px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar6" position="279px -428px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue6" position="583px -422px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rankLabel7" position="31px -468px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar7" position="279px -474px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue7" position="583px -468px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rankLabel8" position="31px -514px" size="237px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="rankBar8" position="279px -520px" size="296px 18px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="rankValue8" position="583px -514px" size="153px 30px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area21" position="766px -148px" size="739px 428px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="782px -156px" size="708px 24px" textSize="17px" textBold="true" text="$l10n_ao_buch_letzte" />
+                    <Text profile="farmTabletText" id="rowTime1" position="782px -188px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText1" position="973px -188px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount1" position="1292px -188px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area22" position="774px -220px" size="723px 26px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="rowTime2" position="782px -220px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText2" position="973px -220px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount2" position="1292px -220px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rowTime3" position="782px -252px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText3" position="973px -252px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount3" position="1292px -252px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area23" position="774px -284px" size="723px 26px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="rowTime4" position="782px -284px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText4" position="973px -284px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount4" position="1292px -284px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rowTime5" position="782px -316px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText5" position="973px -316px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount5" position="1292px -316px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area24" position="774px -348px" size="723px 26px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="rowTime6" position="782px -348px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText6" position="973px -348px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount6" position="1292px -348px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rowTime7" position="782px -380px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText7" position="973px -380px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount7" position="1292px -380px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area25" position="774px -412px" size="723px 26px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="rowTime8" position="782px -412px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText8" position="973px -412px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount8" position="1292px -412px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rowTime9" position="782px -444px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText9" position="973px -444px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount9" position="1292px -444px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area26" position="774px -476px" size="723px 26px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="rowTime10" position="782px -476px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText10" position="973px -476px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount10" position="1292px -476px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="rowTime11" position="782px -508px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText11" position="973px -508px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount11" position="1292px -508px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area27" position="774px -540px" size="723px 26px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="rowTime12" position="782px -540px" size="187px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="rowText12" position="973px -540px" size="325px 26px" textSize="14px" />
+                    <Text profile="farmTabletText" id="rowAmount12" position="1292px -540px" size="187px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="bookScrollTrack" position="1492px -204px" size="6px 346px" imageColor="1 1 1 0.06" />
+                    <Bitmap profile="farmTabletArea" id="bookScrollThumb" position="1492px -204px" size="6px 346px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletArea" id="bookScrollUp" position="1489px -188px" size="12px 12px" imageColor="0.75 0.8 0.85 1" />
+                    <Bitmap profile="farmTabletArea" id="bookScrollDown" position="1489px -554px" size="12px 12px" imageColor="0.75 0.8 0.85 1" />
+                    <Button profile="farmTabletRow" id="bookScrollUpButton" position="1485px -184px" size="20px 20px" onClick="onClickScrollUp" />
+                    <Button profile="farmTabletRow" id="bookScrollDownButton" position="1485px -550px" size="20px 20px" onClick="onClickScrollDown" />
+                    <Text profile="farmTabletText" id="bookFooter" position="15px -588px" size="1490px 30px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    </GuiElement>
+
+        <GuiElement profile="farmTabletPage" id="page3" position="40px -112px" size="1490px 650px" visible="false">
+                    <GuiElement profile="farmTabletOptionRow" position="15px -12px">
+                        <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickFleetPeriod" id="fleetPeriodOption" />
+                        <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_ao_mk_zeitraum" />
+                    </GuiElement>
+                    <GuiElement profile="farmTabletOptionRow" position="661px -12px">
+                        <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickFleetSort" id="fleetSortOption" />
+                        <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_ao_mk_sortieren" />
+                    </GuiElement>
+                    <GuiElement profile="farmTabletOptionRow" position="15px -48px">
+                        <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickFleetFilter" id="fleetFilterOption" />
+                        <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_ao_mk_zeigen" />
+                    </GuiElement>
+                    <GuiElement profile="farmTabletOptionRow" position="661px -48px">
+                        <MultiTextOption profile="fs25_settingsMultiTextOption" onClick="onClickFleetPage" id="fleetPageOption" />
+                        <Text profile="fs25_settingsMultiTextOptionTitle" text="$l10n_ao_mk_seite" />
+                    </GuiElement>
+                    <Bitmap profile="farmTabletArea" id="area28" position="15px -90px" size="286px 70px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="fleetLabel1" position="29px -96px" size="258px 18px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="fleetValue1" position="29px -114px" size="258px 28px" textSize="22px" textBold="true" />
+                    <Text profile="farmTabletText" id="fleetSub1" position="29px -142px" size="258px 16px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area29" position="314px -90px" size="286px 70px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="fleetLabel2" position="327px -96px" size="258px 18px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="fleetValue2" position="327px -114px" size="258px 28px" textSize="22px" textBold="true" />
+                    <Text profile="farmTabletText" id="fleetSub2" position="327px -142px" size="258px 16px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area30" position="612px -90px" size="286px 70px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="fleetLabel3" position="626px -96px" size="258px 18px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="fleetValue3" position="626px -114px" size="258px 28px" textSize="22px" textBold="true" />
+                    <Text profile="farmTabletText" id="fleetSub3" position="626px -142px" size="258px 16px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area31" position="911px -90px" size="286px 70px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="fleetLabel4" position="925px -96px" size="258px 18px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="fleetValue4" position="925px -114px" size="258px 28px" textSize="22px" textBold="true" />
+                    <Text profile="farmTabletText" id="fleetSub4" position="925px -142px" size="258px 16px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area32" position="1209px -90px" size="286px 70px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" id="fleetLabel5" position="1223px -96px" size="258px 18px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="fleetValue5" position="1223px -114px" size="258px 28px" textSize="22px" textBold="true" />
+                    <Text profile="farmTabletText" id="fleetSub5" position="1223px -142px" size="258px 16px" textSize="12px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area33" position="15px -172px" size="1023px 462px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="70px -178px" size="237px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" text="$l10n_ao_mk_hName" />
+                    <Text profile="farmTabletText" position="317px -178px" size="69px 22px" textSize="13px" textAlignment="right" textColor="0.62 0.62 0.62 1" text="$l10n_ao_mk_hStd" />
+                    <Text profile="farmTabletText" position="397px -178px" size="296px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" text="$l10n_ao_mk_hKosten" />
+                    <Text profile="farmTabletText" position="701px -178px" size="108px 22px" textSize="13px" textAlignment="right" textColor="0.62 0.62 0.62 1" text="$l10n_ao_mk_hSumme" />
+                    <Text profile="farmTabletText" position="814px -178px" size="89px 22px" textSize="13px" textAlignment="right" textColor="0.62 0.62 0.62 1" text="$l10n_ao_mk_hEh" />
+                    <Text profile="farmTabletText" position="923px -178px" size="103px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" text="$l10n_ao_mk_hZustand" />
+                    <Bitmap profile="farmTabletArea" id="machineMark1" position="19px -204px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage1" position="29px -204px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName1" position="70px -204px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours1" position="317px -204px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar1_1" position="397px -214px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar1_2" position="397px -214px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar1_3" position="397px -214px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar1_4" position="397px -214px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar1_5" position="397px -214px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum1" position="701px -204px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour1" position="814px -204px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack1" position="923px -216px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar1" position="923px -216px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow1" position="15px -204px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="area34" position="19px -240px" size="1015px 34px" imageColor="1 1 1 0.03" />
+                    <Bitmap profile="farmTabletArea" id="machineMark2" position="19px -240px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage2" position="29px -240px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName2" position="70px -240px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours2" position="317px -240px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar2_1" position="397px -250px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar2_2" position="397px -250px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar2_3" position="397px -250px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar2_4" position="397px -250px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar2_5" position="397px -250px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum2" position="701px -240px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour2" position="814px -240px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack2" position="923px -252px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar2" position="923px -252px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow2" position="15px -240px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="machineMark3" position="19px -276px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage3" position="29px -276px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName3" position="70px -276px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours3" position="317px -276px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar3_1" position="397px -286px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar3_2" position="397px -286px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar3_3" position="397px -286px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar3_4" position="397px -286px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar3_5" position="397px -286px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum3" position="701px -276px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour3" position="814px -276px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack3" position="923px -288px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar3" position="923px -288px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow3" position="15px -276px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="area35" position="19px -312px" size="1015px 34px" imageColor="1 1 1 0.03" />
+                    <Bitmap profile="farmTabletArea" id="machineMark4" position="19px -312px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage4" position="29px -312px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName4" position="70px -312px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours4" position="317px -312px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar4_1" position="397px -322px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar4_2" position="397px -322px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar4_3" position="397px -322px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar4_4" position="397px -322px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar4_5" position="397px -322px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum4" position="701px -312px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour4" position="814px -312px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack4" position="923px -324px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar4" position="923px -324px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow4" position="15px -312px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="machineMark5" position="19px -348px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage5" position="29px -348px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName5" position="70px -348px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours5" position="317px -348px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar5_1" position="397px -358px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar5_2" position="397px -358px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar5_3" position="397px -358px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar5_4" position="397px -358px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar5_5" position="397px -358px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum5" position="701px -348px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour5" position="814px -348px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack5" position="923px -360px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar5" position="923px -360px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow5" position="15px -348px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="area36" position="19px -384px" size="1015px 34px" imageColor="1 1 1 0.03" />
+                    <Bitmap profile="farmTabletArea" id="machineMark6" position="19px -384px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage6" position="29px -384px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName6" position="70px -384px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours6" position="317px -384px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar6_1" position="397px -394px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar6_2" position="397px -394px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar6_3" position="397px -394px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar6_4" position="397px -394px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar6_5" position="397px -394px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum6" position="701px -384px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour6" position="814px -384px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack6" position="923px -396px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar6" position="923px -396px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow6" position="15px -384px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="machineMark7" position="19px -420px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage7" position="29px -420px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName7" position="70px -420px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours7" position="317px -420px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar7_1" position="397px -430px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar7_2" position="397px -430px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar7_3" position="397px -430px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar7_4" position="397px -430px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar7_5" position="397px -430px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum7" position="701px -420px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour7" position="814px -420px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack7" position="923px -432px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar7" position="923px -432px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow7" position="15px -420px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="area37" position="19px -456px" size="1015px 34px" imageColor="1 1 1 0.03" />
+                    <Bitmap profile="farmTabletArea" id="machineMark8" position="19px -456px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage8" position="29px -456px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName8" position="70px -456px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours8" position="317px -456px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar8_1" position="397px -466px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar8_2" position="397px -466px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar8_3" position="397px -466px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar8_4" position="397px -466px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar8_5" position="397px -466px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum8" position="701px -456px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour8" position="814px -456px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack8" position="923px -468px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar8" position="923px -468px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow8" position="15px -456px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="machineMark9" position="19px -492px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage9" position="29px -492px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName9" position="70px -492px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours9" position="317px -492px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar9_1" position="397px -502px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar9_2" position="397px -502px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar9_3" position="397px -502px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar9_4" position="397px -502px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar9_5" position="397px -502px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum9" position="701px -492px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour9" position="814px -492px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack9" position="923px -504px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar9" position="923px -504px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow9" position="15px -492px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="area38" position="19px -528px" size="1015px 34px" imageColor="1 1 1 0.03" />
+                    <Bitmap profile="farmTabletArea" id="machineMark10" position="19px -528px" size="5px 34px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletImage" id="machineImage10" position="29px -528px" size="34px 34px" />
+                    <Text profile="farmTabletText" id="machineName10" position="70px -528px" size="241px 34px" textSize="15px" />
+                    <Text profile="farmTabletText" id="machineHours10" position="317px -528px" size="69px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="machineBar10_1" position="397px -538px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar10_2" position="397px -538px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar10_3" position="397px -538px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar10_4" position="397px -538px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Bitmap profile="farmTabletArea" id="machineBar10_5" position="397px -538px" size="296px 14px" imageColor="1 1 1 1" />
+                    <Text profile="farmTabletText" id="machineSum10" position="701px -528px" size="108px 34px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="machinePerHour10" position="814px -528px" size="89px 34px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="conditionTrack10" position="923px -540px" size="99px 10px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="conditionBar10" position="923px -540px" size="99px 10px" imageColor="0.4 0.8 0.3 1" />
+                    <Button profile="farmTabletRow" id="machineRow10" position="15px -528px" size="1005px 34px" onClick="onClickMachine" />
+                    <Bitmap profile="farmTabletArea" id="fleetScrollTrack" position="1025px -220px" size="6px 326px" imageColor="1 1 1 0.06" />
+                    <Bitmap profile="farmTabletArea" id="fleetScrollThumb" position="1025px -220px" size="6px 326px" imageColor="0.376 0.659 0.290 1" />
+                    <Bitmap profile="farmTabletArea" id="fleetScrollUp" position="1022px -204px" size="12px 12px" imageColor="0.75 0.8 0.85 1" />
+                    <Bitmap profile="farmTabletArea" id="fleetScrollDown" position="1022px -550px" size="12px 12px" imageColor="0.75 0.8 0.85 1" />
+                    <Button profile="farmTabletRow" id="fleetScrollUpButton" position="1018px -200px" size="20px 20px" onClick="onClickScrollUp" />
+                    <Button profile="farmTabletRow" id="fleetScrollDownButton" position="1018px -546px" size="20px 20px" onClick="onClickScrollDown" />
+                    <Bitmap profile="farmTabletArea" id="legendColor1" position="31px -586px" size="14px 14px" imageColor="0.545 0.361 0.839 1" />
+                    <Text profile="farmTabletText" id="legendText1" position="50px -582px" size="168px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="legendColor2" position="228px -586px" size="14px 14px" imageColor="0.922 0.533 0.204 1" />
+                    <Text profile="farmTabletText" id="legendText2" position="248px -582px" size="168px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="legendColor3" position="425px -586px" size="14px 14px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="legendText3" position="445px -582px" size="168px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="legendColor4" position="622px -586px" size="14px 14px" imageColor="0.141 0.651 0.620 1" />
+                    <Text profile="farmTabletText" id="legendText4" position="642px -582px" size="168px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="legendColor5" position="819px -586px" size="14px 14px" imageColor="0.851 0.678 0.161 1" />
+                    <Text profile="farmTabletText" id="legendText5" position="839px -582px" size="168px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="fleetFooter" position="31px -606px" size="995px 24px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area39" position="1054px -172px" size="451px 462px" imageColor="1 1 1 0.045" />
+                    <Bitmap profile="farmTabletImage" id="detailImage" position="1067px -184px" size="108px 110px" />
+                    <Text profile="farmTabletText" id="detailName" position="1188px -186px" size="305px 26px" textSize="18px" textBold="true" />
+                    <Text profile="farmTabletText" id="detailStatus" position="1188px -216px" size="305px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailSub" position="1188px -240px" size="305px 44px" textSize="13px" textColor="0.62 0.62 0.62 1" textMaxNumLines="2" />
+                    <Text profile="farmTabletText" id="detailLabel1" position="1067px -306px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue1" position="1282px -306px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel2" position="1067px -330px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue2" position="1282px -330px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel3" position="1067px -354px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue3" position="1282px -354px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel4" position="1067px -378px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue4" position="1282px -378px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel5" position="1067px -402px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue5" position="1282px -402px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel6" position="1067px -426px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue6" position="1282px -426px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel7" position="1067px -450px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue7" position="1282px -450px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel8" position="1067px -474px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue8" position="1282px -474px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel9" position="1067px -498px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue9" position="1282px -498px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel10" position="1067px -522px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue10" position="1282px -522px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel11" position="1067px -546px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue11" position="1282px -546px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel12" position="1067px -570px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue12" position="1282px -570px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="detailLabel13" position="1067px -594px" size="217px 22px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="detailValue13" position="1282px -594px" size="211px 22px" textSize="14px" textAlignment="right" />
+                    </GuiElement>
+
+        <GuiElement profile="farmTabletPage" id="page4" position="40px -112px" size="1490px 650px" visible="false">
+                    <Bitmap profile="farmTabletArea" id="area40" position="15px -12px" size="844px 618px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="31px -20px" size="812px 24px" textSize="17px" textBold="true" text="$l10n_ao_pc_abTitel" />
+                    <Text profile="farmTabletText" position="31px -56px" size="296px 22px" textSize="13px" textColor="0.62 0.62 0.62 1" text="$l10n_ao_pc_abPosten" />
+                    <Text profile="farmTabletText" position="336px -56px" size="168px 22px" textSize="13px" textAlignment="right" textColor="0.62 0.62 0.62 1" text="$l10n_ao_pc_abNaechste" />
+                    <Text profile="farmTabletText" position="514px -56px" size="158px 22px" textSize="13px" textAlignment="right" textColor="0.62 0.62 0.62 1" text="$l10n_ao_pc_abJahr" />
+                    <Text profile="farmTabletText" position="681px -56px" size="158px 22px" textSize="13px" textAlignment="right" textColor="0.62 0.62 0.62 1" text="$l10n_ao_pc_abVorjahr" />
+                    <Text profile="farmTabletText" id="chargeLabel1" position="31px -84px" size="296px 28px" textSize="15px" />
+                    <Text profile="farmTabletText" id="chargeNext1" position="336px -84px" size="168px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeYear1" position="514px -84px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLastYear1" position="681px -84px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area41" position="23px -116px" size="828px 28px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="chargeLabel2" position="31px -116px" size="296px 28px" textSize="15px" />
+                    <Text profile="farmTabletText" id="chargeNext2" position="336px -116px" size="168px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeYear2" position="514px -116px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLastYear2" position="681px -116px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLabel3" position="31px -148px" size="296px 28px" textSize="15px" />
+                    <Text profile="farmTabletText" id="chargeNext3" position="336px -148px" size="168px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeYear3" position="514px -148px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLastYear3" position="681px -148px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area42" position="23px -180px" size="828px 28px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="chargeLabel4" position="31px -180px" size="296px 28px" textSize="15px" />
+                    <Text profile="farmTabletText" id="chargeNext4" position="336px -180px" size="168px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeYear4" position="514px -180px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLastYear4" position="681px -180px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLabel5" position="31px -212px" size="296px 28px" textSize="15px" />
+                    <Text profile="farmTabletText" id="chargeNext5" position="336px -212px" size="168px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeYear5" position="514px -212px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLastYear5" position="681px -212px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="area43" position="23px -244px" size="828px 28px" imageColor="1 1 1 0.03" />
+                    <Text profile="farmTabletText" id="chargeLabel6" position="31px -244px" size="296px 28px" textSize="15px" />
+                    <Text profile="farmTabletText" id="chargeNext6" position="336px -244px" size="168px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeYear6" position="514px -244px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLastYear6" position="681px -244px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLabel7" position="31px -276px" size="296px 28px" textSize="15px" />
+                    <Text profile="farmTabletText" id="chargeNext7" position="336px -276px" size="168px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeYear7" position="514px -276px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargeLastYear7" position="681px -276px" size="158px 28px" textSize="15px" textAlignment="right" />
+                    <Text profile="farmTabletText" position="31px -322px" size="808px 24px" textSize="15px" textBold="true" text="$l10n_ao_pc_abGrundlagen" />
+                    <Text profile="farmTabletText" id="infoLabel1" position="31px -350px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue1" position="366px -350px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="infoLabel2" position="31px -380px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue2" position="366px -380px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="infoLabel3" position="31px -410px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue3" position="366px -410px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="infoLabel4" position="31px -440px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue4" position="366px -440px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="infoLabel5" position="31px -470px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue5" position="366px -470px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="infoLabel6" position="31px -500px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue6" position="366px -500px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="infoLabel7" position="31px -530px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue7" position="366px -530px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="infoLabel8" position="31px -560px" size="325px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="infoValue8" position="366px -560px" size="473px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="chargesFooter" position="31px -598px" size="818px 26px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    <Bitmap profile="farmTabletArea" id="area44" position="874px -12px" size="631px 618px" imageColor="1 1 1 0.045" />
+                    <Text profile="farmTabletText" position="890px -20px" size="599px 24px" textSize="17px" textBold="true" text="$l10n_ao_pc_abHelfer" />
+                    <Text profile="farmTabletText" id="helperLabel1" position="890px -54px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue1" position="1190px -54px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel2" position="890px -84px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue2" position="1190px -84px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel3" position="890px -114px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue3" position="1190px -114px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel4" position="890px -144px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue4" position="1190px -144px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel5" position="890px -174px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue5" position="1190px -174px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel6" position="890px -204px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue6" position="1190px -204px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel7" position="890px -234px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue7" position="1190px -234px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" position="890px -278px" size="601px 24px" textSize="17px" textBold="true" text="$l10n_ao_pc_abBremse" />
+                    <Text profile="farmTabletText" id="helperLabel8" position="890px -312px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue8" position="1190px -312px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel9" position="890px -342px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue9" position="1190px -342px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel10" position="890px -372px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue10" position="1190px -372px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel11" position="890px -402px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue11" position="1190px -402px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel12" position="890px -432px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue12" position="1190px -432px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel13" position="890px -462px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue13" position="1190px -462px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel14" position="890px -492px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue14" position="1190px -492px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Text profile="farmTabletText" id="helperLabel15" position="890px -522px" size="296px 26px" textSize="14px" textColor="0.62 0.62 0.62 1" />
+                    <Text profile="farmTabletText" id="helperValue15" position="1190px -522px" size="301px 26px" textSize="14px" textAlignment="right" />
+                    <Bitmap profile="farmTabletArea" id="brakeTrack" position="890px -566px" size="601px 14px" imageColor="1 1 1 0.12" />
+                    <Bitmap profile="farmTabletArea" id="brakeBar" position="890px -566px" size="601px 14px" imageColor="0.165 0.471 0.839 1" />
+                    <Text profile="farmTabletText" id="brakeText" position="890px -586px" size="601px 30px" textSize="13px" textColor="0.62 0.62 0.62 1" />
+                    </GuiElement>
+
+        <Button profile="farmTabletHomeButton" id="homeButton" position="55px -772px" size="280px 44px" text="$l10n_ao_pc_heim" onClick="onClickHome" />
+        <BoxLayout profile="farmTabletButtonBox" position="1100px -778px" size="445px 50px">
+            <Button profile="buttonBack" onClick="onClickBack" id="closeButton" />
+        </BoxLayout>
+    </GuiElement>
+
+    <GUIProfiles>
+        <Profile name="farmTabletNoBackground" extends="dialogFullscreenBg">
+            <imageColor value="0 0 0 0" />
+        </Profile>
+        <Profile name="farmTabletFrame" extends="fs25_dialogBg">
+            <imageColor value="1 1 1 0" />
+        </Profile>
+
+        <Profile name="farmTabletPage" extends="emptyPanel" with="anchorTopLeft" />
+
+        <Profile name="farmTabletArea" extends="baseReference" with="anchorTopLeft">
+            <size value="10px 10px" />
+            <imageUVs value="0 0 1 1" />
+            <imageColor value="1 1 1 1" />
+            <imageSliceId value="noSlice" />
+        </Profile>
+        <Profile name="farmTabletImage" extends="farmTabletArea" />
+
+        <Profile name="farmTabletText" extends="fs25_textDefault" with="anchorTopLeft">
+            <textSize value="15px" />
+            <textColor value="1 1 1 1" />
+        </Profile>
+
+        <Profile name="farmTabletOptionRow" extends="emptyPanel" with="anchorTopLeft pivotTopLeft">
+            <size value="620px 34px" />
+        </Profile>
+
+        <Profile name="farmTabletButton" extends="emptyPanel" with="anchorTopLeft">
+            <focusOnHighlight value="true" />
+            <textSize value="16px" />
+            <textBold value="true" />
+            <textAlignment value="center" />
+            <textColor value="0.88 0.92 0.96 1" />
+            <textHighlightedColor value="$preset_fs25_colorMainHighlight" />
+            <textFocusedColor value="$preset_fs25_colorMainHighlight" />
+            <textPressedColor value="$preset_fs25_colorMainHighlight" />
+            <textSelectedColor value="1 1 1 1" />
+        </Profile>
+
+        <Profile name="farmTabletTile" extends="farmTabletButton">
+            <textSize value="18px" />
+            <textVerticalAlignment value="bottom" />
+            <imageColor value="1 1 1 0" />
+            <imageFocusedColor value="1 1 1 0" />
+            <imageSelectedColor value="1 1 1 0" />
+            <imagePressedColor value="1 1 1 0" />
+            <imageHighlightedColor value="1 1 1 0" />
+            <imageSliceId value="noSlice" />
+        </Profile>
+
+        <Profile name="farmTabletHomeButton" extends="farmTabletButton">
+            <textSize value="16px" />
+            <textAlignment value="left" />
+        </Profile>
+
+        <Profile name="farmTabletRow" extends="emptyPanel" with="anchorTopLeft" />
+
+        <Profile name="farmTabletButtonBox" extends="fs25_dialogButtonBox" with="anchorTopLeft" />
+    </GUIProfiles>
+</GUI>
